@@ -1,0 +1,156 @@
+[
+  {
+    "niche_id": "pet-medication",
+    "competitors": [
+      {
+        "name": "Pet Care & Medication Tracker",
+        "rating": "4.91/5 from 11 ratings"
+      },
+      {
+        "name": "Pet Med Minder",
+        "note": "Weight-based dosage calculator"
+      },
+      {
+        "name": "Pet Pill Reminder",
+        "note": "Dose history and vet reports"
+      }
+    ]
+  },
+  {
+    "niche_id": "home-canning",
+    "competitors": [
+      {
+        "name": "Can It",
+        "note": "Inventory, recipes, and batch tracking"
+      },
+      {
+        "name": "Jarred",
+        "note": "Canning journal and pantry"
+      },
+      {
+        "name": "Seal",
+        "note": "USDA-cited safety and processing times"
+      }
+    ]
+  },
+  {
+    "niche_id": "restaurant-food-waste",
+    "competitors": [
+      {
+        "name": "Waste Tally",
+        "note": "Restaurant waste logging and cost impact"
+      },
+      {
+        "name": "TablTrak",
+        "note": "Food cost and margin management"
+      },
+      {
+        "name": "Winnow",
+        "note": "AI waste tracking"
+      }
+    ]
+  },
+  {
+    "niche_id": "tool-library",
+    "competitors": [
+      {
+        "name": "Lend Engine",
+        "note": "Tool-library inventory and loans"
+      },
+      {
+        "name": "ToolTrust",
+        "note": "Barcode checkout and memberships"
+      },
+      {
+        "name": "Fabman",
+        "note": "Makerspace booking and access"
+      }
+    ]
+  },
+  {
+    "niche_id": "3d-printing-filament",
+    "competitors": [
+      {
+        "name": "Spoolstock",
+        "rating": "4.56/5 from 131 ratings"
+      },
+      {
+        "name": "Filament Genius",
+        "note": "Spool usage and project costs"
+      },
+      {
+        "name": "PrintMate",
+        "note": "Cost calculator and sales manager"
+      }
+    ]
+  },
+  {
+    "niche_id": "film-development-log",
+    "competitors": [
+      {
+        "name": "DarkroomLog",
+        "note": "Film roll and printing-session logger"
+      },
+      {
+        "name": "FilmLogPro",
+        "note": "Local-first darkroom logbook"
+      },
+      {
+        "name": "The Darkroom app",
+        "note": "Film workflow companion"
+      }
+    ]
+  },
+  {
+    "niche_id": "pottery-kiln-log",
+    "competitors": [
+      {
+        "name": "ClayLab",
+        "rating": "4.63/5 from 374 ratings"
+      },
+      {
+        "name": "GlazeShare",
+        "rating": "4.66/5 from 32 ratings"
+      }
+    ]
+  },
+  {
+    "niche_id": "coffee-roast-log",
+    "competitors": [
+      {
+        "name": "Roastmaster",
+        "note": "Long-term roast history"
+      },
+      {
+        "name": "CrackLog",
+        "note": "Roast curves and batch cards"
+      }
+    ]
+  },
+  {
+    "niche_id": "fermentation-tracker",
+    "competitors": [
+      {
+        "name": "Fermenty",
+        "note": "Fermentation batches and reminders"
+      },
+      {
+        "name": "Fermento",
+        "note": "Journals, cultures, and HACCP logs"
+      }
+    ]
+  },
+  {
+    "niche_id": "beekeeping-hive-log",
+    "competitors": [
+      {
+        "name": "ApiNote",
+        "rating": "4.4/5 from 8 ratings"
+      },
+      {
+        "name": "Beekeeping Diary",
+        "note": "AI hive-condition analysis"
+      }
+    ]
+  }
+]

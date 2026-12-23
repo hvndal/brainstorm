@@ -1,0 +1,220 @@
+{
+  "stage": "refine_strongest_niche",
+  "research_result": "Refine the strongest remaining niche",
+  "keyword_evidence": [
+    {
+      "keyword": "photophobia restaurant",
+      "app_store_results": 147
+    },
+    {
+      "keyword": "sensory friendly restaurant",
+      "app_store_results": 148
+    },
+    {
+      "keyword": "migraine friendly restaurant",
+      "app_store_results": 154
+    },
+    {
+      "keyword": "food bank inventory app",
+      "app_store_results": 180
+    },
+    {
+      "keyword": "community fridge inventory",
+      "app_store_results": 182
+    },
+    {
+      "keyword": "offline pantry inventory",
+      "app_store_results": 188
+    },
+    {
+      "keyword": "voice pantry app",
+      "app_store_results": 163
+    },
+    {
+      "keyword": "voice grocery list",
+      "app_store_results": 171
+    },
+    {
+      "keyword": "hands free pantry",
+      "app_store_results": 187
+    }
+  ],
+  "competitor_check": [
+    {
+      "niche_id": "visual-comfort-venue-guide",
+      "competitors": [
+        {
+          "name": "SpectrumScan",
+          "note": "Crowdsourced real-time light and sound data"
+        },
+        {
+          "name": "HushMap",
+          "note": "Noise, crowd density, and lighting reports"
+        },
+        {
+          "name": "KultureCity",
+          "note": "Sensory-inclusive certified venues"
+        },
+        {
+          "name": "Atly",
+          "note": "General need-based venue search including quiet cafes"
+        }
+      ]
+    },
+    {
+      "niche_id": "offline-community-pantry",
+      "competitors": [
+        {
+          "name": "FridgeFinder",
+          "note": "Native community-fridge map, inventory, and volunteer coordination; only 2 ratings"
+        },
+        {
+          "name": "Food Pantry Helper",
+          "note": "Cloud-based pantry management"
+        },
+        {
+          "name": "PantrySoft",
+          "note": "Cloud pantry management"
+        },
+        {
+          "name": "PantryLink",
+          "note": "Android offline logging"
+        }
+      ]
+    },
+    {
+      "niche_id": "low-vision-voice-pantry",
+      "competitors": [
+        {
+          "name": "Grocery Pal",
+          "note": "VoiceOver-friendly grocery lists"
+        },
+        {
+          "name": "Well Stockd",
+          "note": "Voice-filled pantry inventory"
+        },
+        {
+          "name": "FoodShiner",
+          "note": "Bluetooth hands-free barcode scanning"
+        },
+        {
+          "name": "Pantryly",
+          "note": "Hands-free cooking"
+        }
+      ]
+    }
+  ],
+  "score": {
+    "visual-comfort-venue-guide": {
+      "demand": 7,
+      "competition": 5,
+      "monetization": 6,
+      "differentiation": 5,
+      "strategic_fit": 7,
+      "total": 6.0
+    },
+    "offline-community-pantry": {
+      "demand": 8,
+      "competition": 6,
+      "monetization": 7,
+      "differentiation": 7,
+      "strategic_fit": 8,
+      "total": 7.2
+    },
+    "low-vision-voice-pantry": {
+      "demand": 7,
+      "competition": 5,
+      "monetization": 6,
+      "differentiation": 6,
+      "strategic_fit": 7,
+      "total": 6.2
+    }
+  },
+  "decision": {
+    "visual-comfort-venue-guide": {
+      "decision": "reject_after_cross_check",
+      "reason": "Lighting and glare venue discovery looked differentiated, but SpectrumScan and HushMap directly cover light, sound, crowds, and venue reports."
+    },
+    "offline-community-pantry": {
+      "decision": "provisional_keep",
+      "reason": "Small pantries and community fridges may need an offline-native iOS workflow for donations, volunteer intake, and privacy-preserving distribution; existing options are mostly cloud/web or direct native apps."
+    },
+    "low-vision-voice-pantry": {
+      "decision": "reject_generic",
+      "reason": "Voice entry and hands-free cooking are requested by users, but grocery lists, voice fills, Bluetooth scanning, and accessible recipe apps already cover adjacent workflows."
+    }
+  },
+  "open_questions": [
+    "Is there a remaining lighting-specific gap after SpectrumScan and HushMap?",
+    "Would users trust crowdsourced lighting measurements?",
+    "Will small pantries adopt a native offline app instead of spreadsheets or cloud tools?",
+    "Can barcode donation intake and client privacy be simplified enough for volunteers?",
+    "What nonprofit pricing or grant model fits?",
+    "Is there a specific unmet workflow beyond voice grocery lists and hands-free cooking?",
+    "Would blind users prefer inventory, shopping, or recipe guidance?"
+  ],
+  "sources": [
+    {
+      "title": "PLOS One visual snow prevalence",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0276971"
+    },
+    {
+      "title": "SpectrumScan App Store",
+      "url": "https://apps.apple.com/us/app/spectrumscan/id6746865649"
+    },
+    {
+      "title": "HushMap App Store",
+      "url": "https://apps.apple.com/us/app/hushmap/id6748575846"
+    },
+    {
+      "title": "Light sensitivity daily-life guide",
+      "url": "https://www.lightsensitivity.org/guides/living-with-light-sensitivity/"
+    },
+    {
+      "title": "FridgeFinder App Store",
+      "url": "https://apps.apple.com/us/app/fridgefinder/id6755344724"
+    },
+    {
+      "title": "Food Pantry Helper",
+      "url": "https://www.foodpantryhelper.com/"
+    },
+    {
+      "title": "PantrySoft",
+      "url": "https://pantrysoft.com/"
+    },
+    {
+      "title": "Capterra Oasis Insight review summary",
+      "url": "https://www.capterra.com/p/165737/Oasis-Insight/"
+    },
+    {
+      "title": "NoWaste App Store review requesting voice entry",
+      "url": "https://apps.apple.com/us/app/nowaste-food-inventory-list/id926211004"
+    },
+    {
+      "title": "Grocery Pal accessibility review",
+      "url": "https://afb.org/aw/14/5/15696"
+    },
+    {
+      "title": "Well Stockd voice inventory",
+      "url": "https://www.wellstockd.com/blog/voice-inventory-app"
+    }
+  ],
+  "assumptions": [
+    "US App Store and web evidence; scores are heuristic.",
+    "Localization ignored.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Keyword search volume and app-specific demand are not verified.",
+      "Monetization willingness-to-pay is not verified."
+    ],
+    "conflicts": [
+      "Several initially promising niches have direct competitors and were rejected after cross-checking."
+    ],
+    "verified_claims": [
+      "App Store result counts and competitor listings were checked where available."
+    ]
+  },
+  "next_prompt": "Run additional industry refinement rounds. Reject candidates with direct competitors and do not claim a validated winner without demand evidence."
+}

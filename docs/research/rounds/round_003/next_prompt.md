@@ -1,0 +1,1 @@
+Reject weak ideas using weighted scores and direct-competitor evidence. Cross-check every claim against the research library.

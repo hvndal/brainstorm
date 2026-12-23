@@ -1,0 +1,12 @@
+{
+  "unsupported_claims": [
+    "Keyword search volume and app-specific demand are not verified.",
+    "Monetization willingness-to-pay is not verified."
+  ],
+  "conflicts": [
+    "Several initially promising niches have direct competitors and were rejected after cross-checking."
+  ],
+  "verified_claims": [
+    "App Store result counts and competitor listings were checked where available."
+  ]
+}

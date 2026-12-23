@@ -1,0 +1,14 @@
+{
+  "visual-comfort-venue-guide": {
+    "decision": "reject_after_cross_check",
+    "reason": "Lighting and glare venue discovery looked differentiated, but SpectrumScan and HushMap directly cover light, sound, crowds, and venue reports."
+  },
+  "offline-community-pantry": {
+    "decision": "provisional_keep",
+    "reason": "Small pantries and community fridges may need an offline-native iOS workflow for donations, volunteer intake, and privacy-preserving distribution; existing options are mostly cloud/web or direct native apps."
+  },
+  "low-vision-voice-pantry": {
+    "decision": "reject_generic",
+    "reason": "Voice entry and hands-free cooking are requested by users, but grocery lists, voice fills, Bluetooth scanning, and accessible recipe apps already cover adjacent workflows."
+  }
+}

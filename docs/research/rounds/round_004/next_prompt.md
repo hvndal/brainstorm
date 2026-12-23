@@ -1,0 +1,1 @@
+Refine the strongest remaining candidate: offline-first community pantry and fridge inventory. Cross-check against FridgeFinder and cloud pantry systems.

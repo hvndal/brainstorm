@@ -1,0 +1,82 @@
+{
+  "visual-comfort-venue-guide": {
+    "decision": "reject_after_cross_check",
+    "reason": "Lighting and glare venue discovery looked differentiated, but SpectrumScan and HushMap directly cover light, sound, crowds, and venue reports."
+  },
+  "offline-community-pantry": {
+    "decision": "provisional_keep",
+    "reason": "Small pantries and community fridges may need an offline-native iOS workflow for donations, volunteer intake, and privacy-preserving distribution; existing options are mostly cloud/web or direct native apps."
+  },
+  "low-vision-voice-pantry": {
+    "decision": "reject_generic",
+    "reason": "Voice entry and hands-free cooking are requested by users, but grocery lists, voice fills, Bluetooth scanning, and accessible recipe apps already cover adjacent workflows."
+  },
+  "medication-caregiver": {
+    "decision": "reject",
+    "reason": "Hero and Medisafe have very large rating counts and established medication workflows."
+  },
+  "subscription-tracker": {
+    "decision": "reject",
+    "reason": "Rocket Money and Bobby have large installed bases; bill negotiation services also exist."
+  },
+  "pantry-food-waste": {
+    "decision": "reject_generic",
+    "reason": "Food waste is a real problem, but many apps already scan receipts, track expiry, share inventory, and suggest meals."
+  },
+  "dyslexia-voice-journal": {
+    "decision": "reject_generic",
+    "reason": "Voice journaling and AI note-taking for dyslexia already have direct products and strong ratings."
+  },
+  "tenant-maintenance-log": {
+    "decision": "reject_generic",
+    "reason": "Resident portals, deposit documentation apps, and maintenance-request timelines already cover the workflow."
+  },
+  "digital-legacy-planner": {
+    "decision": "reject",
+    "reason": "Tripple, Beneficiary Plan, DGLegacy, and other digital-estate products already cover assets, beneficiaries, and legacy planning."
+  },
+  "accessible-cooking": {
+    "decision": "reject",
+    "reason": "Cookie Voice Recipes, Scran, and Be My Eyes already address accessible recipe import, voice guidance, and low-vision cooking."
+  },
+  "pet-medication": {
+    "decision": "reject",
+    "reason": "Dedicated pet medication apps already cover multiple pets, schedules, dose history, refills, and weight-based dosing."
+  },
+  "home-canning": {
+    "decision": "reject",
+    "reason": "Can It, Jarred, and Seal already cover batch logs, inventory, and USDA-cited canning safety."
+  },
+  "restaurant-food-waste": {
+    "decision": "reject",
+    "reason": "Waste Tally, TablTrak, and Winnow already provide restaurant waste tracking and cost insights."
+  },
+  "tool-library": {
+    "decision": "reject",
+    "reason": "Lend Engine, ToolTrust, vFound, Spacebring, Fabman, and Zipper already cover tool loans, equipment booking, certifications, and memberships."
+  },
+  "3d-printing-filament": {
+    "decision": "reject",
+    "reason": "Spoolstock, Filament Genius, Filament Flow, and PrintMate already cover spool inventory, usage, and project costs."
+  },
+  "film-development-log": {
+    "decision": "reject",
+    "reason": "DarkroomLog, FilmLogPro, The Darkroom app, and other film tools already cover rolls, development sessions, chemistry, and printing records."
+  },
+  "pottery-kiln-log": {
+    "decision": "reject",
+    "reason": "ClayLab and GlazeShare already track pottery pieces, glazes, firings, and studio inventory."
+  },
+  "coffee-roast-log": {
+    "decision": "reject",
+    "reason": "Roastmaster and CrackLog already cover roast history, temperature curves, and batch records."
+  },
+  "fermentation-tracker": {
+    "decision": "reject",
+    "reason": "Fermenty and Fermento already cover batches, timelines, pH, salt percentages, reminders, and exports."
+  },
+  "beekeeping-hive-log": {
+    "decision": "reject",
+    "reason": "ApiNote and Beekeeping Diary already cover inspections, queens, treatments, harvests, and AI-assisted records."
+  }
+}

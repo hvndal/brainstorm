@@ -1,0 +1,162 @@
+{
+  "visual-comfort-venue-guide": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 5,
+    "strategic_fit": 7,
+    "total": 6.0
+  },
+  "offline-community-pantry": {
+    "demand": 8,
+    "competition": 6,
+    "monetization": 7,
+    "differentiation": 7,
+    "strategic_fit": 8,
+    "total": 7.2
+  },
+  "low-vision-voice-pantry": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 6,
+    "strategic_fit": 7,
+    "total": 6.2
+  },
+  "medication-caregiver": {
+    "demand": 8,
+    "competition": 2,
+    "monetization": 7,
+    "differentiation": 2,
+    "strategic_fit": 5,
+    "total": 4.95
+  },
+  "subscription-tracker": {
+    "demand": 7,
+    "competition": 2,
+    "monetization": 7,
+    "differentiation": 2,
+    "strategic_fit": 5,
+    "total": 4.7
+  },
+  "pantry-food-waste": {
+    "demand": 8,
+    "competition": 4,
+    "monetization": 7,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.9
+  },
+  "dyslexia-voice-journal": {
+    "demand": 6,
+    "competition": 4,
+    "monetization": 6,
+    "differentiation": 3,
+    "strategic_fit": 6,
+    "total": 5.0
+  },
+  "tenant-maintenance-log": {
+    "demand": 6,
+    "competition": 4,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.2
+  },
+  "digital-legacy-planner": {
+    "demand": 5,
+    "competition": 5,
+    "monetization": 7,
+    "differentiation": 4,
+    "strategic_fit": 5,
+    "total": 5.2
+  },
+  "accessible-cooking": {
+    "demand": 7,
+    "competition": 3,
+    "monetization": 6,
+    "differentiation": 3,
+    "strategic_fit": 6,
+    "total": 5.05
+  },
+  "pet-medication": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.65
+  },
+  "home-canning": {
+    "demand": 6,
+    "competition": 5,
+    "monetization": 5,
+    "differentiation": 4,
+    "strategic_fit": 5,
+    "total": 5.05
+  },
+  "restaurant-food-waste": {
+    "demand": 7,
+    "competition": 4,
+    "monetization": 8,
+    "differentiation": 4,
+    "strategic_fit": 7,
+    "total": 6.0
+  },
+  "tool-library": {
+    "demand": 6,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.4
+  },
+  "3d-printing-filament": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.65
+  },
+  "film-development-log": {
+    "demand": 5,
+    "competition": 5,
+    "monetization": 5,
+    "differentiation": 4,
+    "strategic_fit": 5,
+    "total": 4.8
+  },
+  "pottery-kiln-log": {
+    "demand": 6,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.4
+  },
+  "coffee-roast-log": {
+    "demand": 6,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.4
+  },
+  "fermentation-tracker": {
+    "demand": 6,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.4
+  },
+  "beekeeping-hive-log": {
+    "demand": 6,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.4
+  }
+}

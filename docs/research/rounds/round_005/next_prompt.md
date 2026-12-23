@@ -1,0 +1,1 @@
+Run additional industry refinement rounds. Reject candidates with direct competitors and do not claim a validated winner without demand evidence.

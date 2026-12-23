@@ -4,6 +4,8 @@
 
 This repository includes a standard-library Python workflow for discovering, evaluating, refining, and blueprinting new iOS app ideas with chained prompts.
 
+A curated research snapshot from the latest cross-industry iteration is available in [docs/research](docs/research/README.md).
+
 The workflow chains these stages:
 
 1. Discover niches

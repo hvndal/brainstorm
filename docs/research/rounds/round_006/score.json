@@ -1,0 +1,82 @@
+{
+  "pet-medication": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.65
+  },
+  "home-canning": {
+    "demand": 6,
+    "competition": 5,
+    "monetization": 5,
+    "differentiation": 4,
+    "strategic_fit": 5,
+    "total": 5.05
+  },
+  "restaurant-food-waste": {
+    "demand": 7,
+    "competition": 4,
+    "monetization": 8,
+    "differentiation": 4,
+    "strategic_fit": 7,
+    "total": 6.0
+  },
+  "tool-library": {
+    "demand": 6,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.4
+  },
+  "3d-printing-filament": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.65
+  },
+  "film-development-log": {
+    "demand": 5,
+    "competition": 5,
+    "monetization": 5,
+    "differentiation": 4,
+    "strategic_fit": 5,
+    "total": 4.8
+  },
+  "pottery-kiln-log": {
+    "demand": 6,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.4
+  },
+  "coffee-roast-log": {
+    "demand": 6,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.4
+  },
+  "fermentation-tracker": {
+    "demand": 6,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.4
+  },
+  "beekeeping-hive-log": {
+    "demand": 6,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.4
+  }
+}

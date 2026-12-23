@@ -1,0 +1,1 @@
+Verify search demand and App Store keyword evidence for the discovered niches. Do not treat App Store result counts as search volume.

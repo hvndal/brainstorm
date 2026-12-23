@@ -1,0 +1,367 @@
+{
+  "status": "research_snapshot_complete_no_validated_winner",
+  "app_store_scope": "US",
+  "localization": "ignored",
+  "niches": [
+    {
+      "id": "visual-comfort-venue-guide",
+      "title": "Visual-comfort venue guide",
+      "industry": "Accessibility / food / travel",
+      "hypothesis": "Lighting and glare venue discovery looked differentiated, but SpectrumScan and HushMap directly cover light, sound, crowds, and venue reports.",
+      "scores": {
+        "demand": 7,
+        "competition": 5,
+        "monetization": 6,
+        "differentiation": 5,
+        "strategic_fit": 7,
+        "total": 6.0
+      },
+      "decision": "reject_after_cross_check",
+      "reason": "Lighting and glare venue discovery looked differentiated, but SpectrumScan and HushMap directly cover light, sound, crowds, and venue reports."
+    },
+    {
+      "id": "offline-community-pantry",
+      "title": "Offline-first community pantry and fridge inventory",
+      "industry": "Food / nonprofit / community",
+      "hypothesis": "Small pantries and community fridges may need an offline-native iOS workflow for donations, volunteer intake, and privacy-preserving distribution; existing options are mostly cloud/web or direct native apps.",
+      "scores": {
+        "demand": 8,
+        "competition": 6,
+        "monetization": 7,
+        "differentiation": 7,
+        "strategic_fit": 8,
+        "total": 7.2
+      },
+      "decision": "provisional_keep",
+      "reason": "Small pantries and community fridges may need an offline-native iOS workflow for donations, volunteer intake, and privacy-preserving distribution; existing options are mostly cloud/web or direct native apps."
+    },
+    {
+      "id": "low-vision-voice-pantry",
+      "title": "Hands-free voice pantry inventory for low-vision users",
+      "industry": "Cooking / accessibility",
+      "hypothesis": "Voice entry and hands-free cooking are requested by users, but grocery lists, voice fills, Bluetooth scanning, and accessible recipe apps already cover adjacent workflows.",
+      "scores": {
+        "demand": 7,
+        "competition": 5,
+        "monetization": 6,
+        "differentiation": 6,
+        "strategic_fit": 7,
+        "total": 6.2
+      },
+      "decision": "reject_generic",
+      "reason": "Voice entry and hands-free cooking are requested by users, but grocery lists, voice fills, Bluetooth scanning, and accessible recipe apps already cover adjacent workflows."
+    },
+    {
+      "id": "medication-caregiver",
+      "title": "Caregiver medication management",
+      "industry": "Health / caregiving",
+      "hypothesis": "Hero and Medisafe have very large rating counts and established medication workflows.",
+      "scores": {
+        "demand": 8,
+        "competition": 2,
+        "monetization": 7,
+        "differentiation": 2,
+        "strategic_fit": 5,
+        "total": 4.95
+      },
+      "decision": "reject",
+      "reason": "Hero and Medisafe have very large rating counts and established medication workflows."
+    },
+    {
+      "id": "subscription-tracker",
+      "title": "Subscription and recurring-bill tracker",
+      "industry": "Finance",
+      "hypothesis": "Rocket Money and Bobby have large installed bases; bill negotiation services also exist.",
+      "scores": {
+        "demand": 7,
+        "competition": 2,
+        "monetization": 7,
+        "differentiation": 2,
+        "strategic_fit": 5,
+        "total": 4.7
+      },
+      "decision": "reject",
+      "reason": "Rocket Money and Bobby have large installed bases; bill negotiation services also exist."
+    },
+    {
+      "id": "pantry-food-waste",
+      "title": "Generic pantry expiry and household food-waste tracker",
+      "industry": "Cooking / food",
+      "hypothesis": "Food waste is a real problem, but many apps already scan receipts, track expiry, share inventory, and suggest meals.",
+      "scores": {
+        "demand": 8,
+        "competition": 4,
+        "monetization": 7,
+        "differentiation": 4,
+        "strategic_fit": 6,
+        "total": 5.9
+      },
+      "decision": "reject_generic",
+      "reason": "Food waste is a real problem, but many apps already scan receipts, track expiry, share inventory, and suggest meals."
+    },
+    {
+      "id": "dyslexia-voice-journal",
+      "title": "Generic dyslexia voice journal",
+      "industry": "AI / accessibility / education",
+      "hypothesis": "Voice journaling and AI note-taking for dyslexia already have direct products and strong ratings.",
+      "scores": {
+        "demand": 6,
+        "competition": 4,
+        "monetization": 6,
+        "differentiation": 3,
+        "strategic_fit": 6,
+        "total": 5.0
+      },
+      "decision": "reject_generic",
+      "reason": "Voice journaling and AI note-taking for dyslexia already have direct products and strong ratings."
+    },
+    {
+      "id": "tenant-maintenance-log",
+      "title": "Generic tenant maintenance and photo log",
+      "industry": "Home / renters",
+      "hypothesis": "Resident portals, deposit documentation apps, and maintenance-request timelines already cover the workflow.",
+      "scores": {
+        "demand": 6,
+        "competition": 4,
+        "monetization": 6,
+        "differentiation": 4,
+        "strategic_fit": 6,
+        "total": 5.2
+      },
+      "decision": "reject_generic",
+      "reason": "Resident portals, deposit documentation apps, and maintenance-request timelines already cover the workflow."
+    },
+    {
+      "id": "digital-legacy-planner",
+      "title": "Digital legacy and estate planner",
+      "industry": "Digital life / finance",
+      "hypothesis": "Tripple, Beneficiary Plan, DGLegacy, and other digital-estate products already cover assets, beneficiaries, and legacy planning.",
+      "scores": {
+        "demand": 5,
+        "competition": 5,
+        "monetization": 7,
+        "differentiation": 4,
+        "strategic_fit": 5,
+        "total": 5.2
+      },
+      "decision": "reject",
+      "reason": "Tripple, Beneficiary Plan, DGLegacy, and other digital-estate products already cover assets, beneficiaries, and legacy planning."
+    },
+    {
+      "id": "accessible-cooking",
+      "title": "Accessible or voice-guided cooking app",
+      "industry": "Cooking / accessibility / AI",
+      "hypothesis": "Cookie Voice Recipes, Scran, and Be My Eyes already address accessible recipe import, voice guidance, and low-vision cooking.",
+      "scores": {
+        "demand": 7,
+        "competition": 3,
+        "monetization": 6,
+        "differentiation": 3,
+        "strategic_fit": 6,
+        "total": 5.05
+      },
+      "decision": "reject",
+      "reason": "Cookie Voice Recipes, Scran, and Be My Eyes already address accessible recipe import, voice guidance, and low-vision cooking."
+    },
+    {
+      "id": "pet-medication",
+      "title": "Pet medication reminder and tracker",
+      "industry": "Pet care / health",
+      "hypothesis": "Dedicated pet medication apps already cover multiple pets, schedules, dose history, refills, and weight-based dosing.",
+      "scores": {
+        "demand": 7,
+        "competition": 5,
+        "monetization": 6,
+        "differentiation": 4,
+        "strategic_fit": 6,
+        "total": 5.65
+      },
+      "decision": "reject",
+      "reason": "Dedicated pet medication apps already cover multiple pets, schedules, dose history, refills, and weight-based dosing."
+    },
+    {
+      "id": "home-canning",
+      "title": "Home canning and food-preservation log",
+      "industry": "Cooking / homesteading",
+      "hypothesis": "Can It, Jarred, and Seal already cover batch logs, inventory, and USDA-cited canning safety.",
+      "scores": {
+        "demand": 6,
+        "competition": 5,
+        "monetization": 5,
+        "differentiation": 4,
+        "strategic_fit": 5,
+        "total": 5.05
+      },
+      "decision": "reject",
+      "reason": "Can It, Jarred, and Seal already cover batch logs, inventory, and USDA-cited canning safety."
+    },
+    {
+      "id": "restaurant-food-waste",
+      "title": "Restaurant food-waste tracking",
+      "industry": "Food service / B2B",
+      "hypothesis": "Waste Tally, TablTrak, and Winnow already provide restaurant waste tracking and cost insights.",
+      "scores": {
+        "demand": 7,
+        "competition": 4,
+        "monetization": 8,
+        "differentiation": 4,
+        "strategic_fit": 7,
+        "total": 6.0
+      },
+      "decision": "reject",
+      "reason": "Waste Tally, TablTrak, and Winnow already provide restaurant waste tracking and cost insights."
+    },
+    {
+      "id": "tool-library",
+      "title": "Community tool library and makerspace booking",
+      "industry": "Community / making",
+      "hypothesis": "Lend Engine, ToolTrust, vFound, Spacebring, Fabman, and Zipper already cover tool loans, equipment booking, certifications, and memberships.",
+      "scores": {
+        "demand": 6,
+        "competition": 5,
+        "monetization": 6,
+        "differentiation": 4,
+        "strategic_fit": 6,
+        "total": 5.4
+      },
+      "decision": "reject",
+      "reason": "Lend Engine, ToolTrust, vFound, Spacebring, Fabman, and Zipper already cover tool loans, equipment booking, certifications, and memberships."
+    },
+    {
+      "id": "3d-printing-filament",
+      "title": "3D printing filament inventory and cost tracking",
+      "industry": "Making / 3D printing",
+      "hypothesis": "Spoolstock, Filament Genius, Filament Flow, and PrintMate already cover spool inventory, usage, and project costs.",
+      "scores": {
+        "demand": 7,
+        "competition": 5,
+        "monetization": 6,
+        "differentiation": 4,
+        "strategic_fit": 6,
+        "total": 5.65
+      },
+      "decision": "reject",
+      "reason": "Spoolstock, Filament Genius, Filament Flow, and PrintMate already cover spool inventory, usage, and project costs."
+    },
+    {
+      "id": "film-development-log",
+      "title": "Film photography and darkroom log",
+      "industry": "Photography / hobby",
+      "hypothesis": "DarkroomLog, FilmLogPro, The Darkroom app, and other film tools already cover rolls, development sessions, chemistry, and printing records.",
+      "scores": {
+        "demand": 5,
+        "competition": 5,
+        "monetization": 5,
+        "differentiation": 4,
+        "strategic_fit": 5,
+        "total": 4.8
+      },
+      "decision": "reject",
+      "reason": "DarkroomLog, FilmLogPro, The Darkroom app, and other film tools already cover rolls, development sessions, chemistry, and printing records."
+    },
+    {
+      "id": "pottery-kiln-log",
+      "title": "Pottery kiln and glaze log",
+      "industry": "Ceramics / hobby",
+      "hypothesis": "ClayLab and GlazeShare already track pottery pieces, glazes, firings, and studio inventory.",
+      "scores": {
+        "demand": 6,
+        "competition": 5,
+        "monetization": 6,
+        "differentiation": 4,
+        "strategic_fit": 6,
+        "total": 5.4
+      },
+      "decision": "reject",
+      "reason": "ClayLab and GlazeShare already track pottery pieces, glazes, firings, and studio inventory."
+    },
+    {
+      "id": "coffee-roast-log",
+      "title": "Home coffee roasting log",
+      "industry": "Coffee / hobby",
+      "hypothesis": "Roastmaster and CrackLog already cover roast history, temperature curves, and batch records.",
+      "scores": {
+        "demand": 6,
+        "competition": 5,
+        "monetization": 6,
+        "differentiation": 4,
+        "strategic_fit": 6,
+        "total": 5.4
+      },
+      "decision": "reject",
+      "reason": "Roastmaster and CrackLog already cover roast history, temperature curves, and batch records."
+    },
+    {
+      "id": "fermentation-tracker",
+      "title": "Home fermentation tracker",
+      "industry": "Food / homesteading",
+      "hypothesis": "Fermenty and Fermento already cover batches, timelines, pH, salt percentages, reminders, and exports.",
+      "scores": {
+        "demand": 6,
+        "competition": 5,
+        "monetization": 6,
+        "differentiation": 4,
+        "strategic_fit": 6,
+        "total": 5.4
+      },
+      "decision": "reject",
+      "reason": "Fermenty and Fermento already cover batches, timelines, pH, salt percentages, reminders, and exports."
+    },
+    {
+      "id": "beekeeping-hive-log",
+      "title": "Beekeeping hive and apiary log",
+      "industry": "Hobby / agriculture",
+      "hypothesis": "ApiNote and Beekeeping Diary already cover inspections, queens, treatments, harvests, and AI-assisted records.",
+      "scores": {
+        "demand": 6,
+        "competition": 5,
+        "monetization": 6,
+        "differentiation": 4,
+        "strategic_fit": 6,
+        "total": 5.4
+      },
+      "decision": "reject",
+      "reason": "ApiNote and Beekeeping Diary already cover inspections, queens, treatments, harvests, and AI-assisted records."
+    }
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "stage": "discover_niches",
+      "title": "Discover iOS niche opportunities across multiple industries",
+      "niches_evaluated": 10
+    },
+    {
+      "round": 2,
+      "stage": "verify_search_demand",
+      "title": "Verify search demand and keyword evidence",
+      "niches_evaluated": 20
+    },
+    {
+      "round": 3,
+      "stage": "check_competition_monetization",
+      "title": "Check App Store competition and monetization",
+      "niches_evaluated": 20
+    },
+    {
+      "round": 4,
+      "stage": "reject_weak_ideas",
+      "title": "Reject weak ideas and select a provisional candidate",
+      "niches_evaluated": 20
+    },
+    {
+      "round": 5,
+      "stage": "refine_strongest_niche",
+      "title": "Refine the strongest remaining niche",
+      "niches_evaluated": 3
+    },
+    {
+      "round": 6,
+      "stage": "iterative_refinement",
+      "title": "Continue cross-industry refinement and cross-checking",
+      "niches_evaluated": 10
+    }
+  ],
+  "provisional_candidate": "offline-community-pantry",
+  "validated_winner": null
+}
