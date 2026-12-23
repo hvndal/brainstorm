@@ -1,0 +1,22 @@
+{
+  "id": "everything",
+  "name": "Any industry",
+  "description": "Open-ended iOS niche research across any industry, audience, or workflow.",
+  "markets": [],
+  "audiences": [],
+  "seed_keywords": [],
+  "monetization_models": [
+    "free",
+    "freemium",
+    "subscription",
+    "one-time purchase",
+    "usage-based pricing"
+  ],
+  "constraints": [
+    "Use the supplied topic and audience when provided.",
+    "Otherwise discover niches across technology, food, health, finance, education, productivity, creativity, home, travel, and other industries.",
+    "Do not invent demand, competition, pricing, or user evidence.",
+    "Ignore localization and internationalization."
+  ],
+  "instructions": "Treat this preset as a starting point for any industry and narrow the search to a specific underserved workflow."
+}
