@@ -1,0 +1,14 @@
+{
+  "status": "37_round_research_complete_5_provisional_candidates",
+  "rounds_completed": 37,
+  "provisional_candidates": [
+    "claim-ground",
+    "plan-check",
+    "swift-lens",
+    "uncertain",
+    "memory-port"
+  ],
+  "validated_winner": null,
+  "apis_allowed": true,
+  "app_implementation": false
+}

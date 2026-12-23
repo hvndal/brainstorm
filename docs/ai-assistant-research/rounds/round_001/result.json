@@ -1,0 +1,49 @@
+{
+  "round": 1,
+  "stage": "research_round",
+  "research_result": {
+    "id": "claim-ground",
+    "title": "ClaimGround",
+    "problem": "LLMs hallucinate and citations can be wrong; claims need claim-level evidence checks."
+  },
+  "keyword_evidence": [
+    {
+      "query": "ClaimGround",
+      "source": "https://arxiv.org/html/2610.10971v1"
+    }
+  ],
+  "competitor_check": "Direct legal research products exist, but a general claim-level evidence graph with support verdicts and contradiction detection remains differentiated.",
+  "score": {
+    "demand": 8,
+    "competition": 5,
+    "monetization": 8,
+    "differentiation": 8,
+    "strategic_fit": 8,
+    "total": 7.4
+  },
+  "decision": "provisional_keep",
+  "open_questions": [
+    "Is there a differentiated production adoption path?",
+    "Is keyword demand validated?"
+  ],
+  "sources": [
+    {
+      "title": "PARCEL claim-level hallucination benchmark",
+      "url": "https://arxiv.org/html/2610.10971v1"
+    }
+  ],
+  "assumptions": [
+    "US market and web evidence; scores are heuristic.",
+    "APIs are allowed.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Demand and willingness-to-pay are not verified."
+    ],
+    "conflicts": [
+      "Direct legal research products exist, but a general claim-level evidence graph with support verdicts and contradiction detection remains differentiated."
+    ]
+  },
+  "next_prompt": "Continue to the next research round."
+}

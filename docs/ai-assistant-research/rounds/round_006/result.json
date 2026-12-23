@@ -1,0 +1,48 @@
+{
+  "round": 6,
+  "stage": "research_round",
+  "research_result": {
+    "id": "privacy-on-device",
+    "title": "Private on-device AI assistant",
+    "problem": "Cloud AI exposes private data."
+  },
+  "keyword_evidence": [
+    {
+      "query": "Private on-device AI assistant",
+      "source": "https://www.layla-network.ai/"
+    }
+  ],
+  "competitor_check": "Layla, Secret AI, and On Device AI already provide private local assistants.",
+  "score": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.65
+  },
+  "decision": "reject",
+  "open_questions": [
+    "Can this be differentiated from existing products?"
+  ],
+  "sources": [
+    {
+      "title": "Layla private offline AI assistant",
+      "url": "https://www.layla-network.ai/"
+    }
+  ],
+  "assumptions": [
+    "US market and web evidence; scores are heuristic.",
+    "APIs are allowed.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Demand and willingness-to-pay are not verified."
+    ],
+    "conflicts": [
+      "Layla, Secret AI, and On Device AI already provide private local assistants."
+    ]
+  },
+  "next_prompt": "Continue to the next research round."
+}

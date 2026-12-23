@@ -1,0 +1,48 @@
+{
+  "round": 14,
+  "stage": "research_round",
+  "research_result": {
+    "id": "human-approval",
+    "title": "Human-in-the-loop approval assistant",
+    "problem": "Autonomous agents can take unsafe actions."
+  },
+  "keyword_evidence": [
+    {
+      "query": "Human-in-the-loop approval assistant",
+      "source": "https://learn.microsoft.com/en-us/agent-framework/agents/tools/tool-approval"
+    }
+  ],
+  "competitor_check": "Microsoft, StackAI, and QueryNow already document and provide approval workflows.",
+  "score": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.65
+  },
+  "decision": "reject",
+  "open_questions": [
+    "Can this be differentiated from existing products?"
+  ],
+  "sources": [
+    {
+      "title": "Microsoft human-in-the-loop approvals",
+      "url": "https://learn.microsoft.com/en-us/agent-framework/agents/tools/tool-approval"
+    }
+  ],
+  "assumptions": [
+    "US market and web evidence; scores are heuristic.",
+    "APIs are allowed.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Demand and willingness-to-pay are not verified."
+    ],
+    "conflicts": [
+      "Microsoft, StackAI, and QueryNow already document and provide approval workflows."
+    ]
+  },
+  "next_prompt": "Continue to the next research round."
+}

@@ -1,0 +1,48 @@
+{
+  "round": 27,
+  "stage": "research_round",
+  "research_result": {
+    "id": "neurodivergent-communication",
+    "title": "Neurodivergent communication assistant",
+    "problem": "Dense or ambiguous language creates communication barriers."
+  },
+  "keyword_evidence": [
+    {
+      "query": "Neurodivergent communication assistant",
+      "source": "https://www.neurodivarsity.com/resources/autism"
+    }
+  ],
+  "competitor_check": "Neurodivarsity and dyslexia communication tools already provide plain-language support.",
+  "score": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.65
+  },
+  "decision": "reject",
+  "open_questions": [
+    "Can this be differentiated from existing products?"
+  ],
+  "sources": [
+    {
+      "title": "ASTI for autism",
+      "url": "https://www.neurodivarsity.com/resources/autism"
+    }
+  ],
+  "assumptions": [
+    "US market and web evidence; scores are heuristic.",
+    "APIs are allowed.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Demand and willingness-to-pay are not verified."
+    ],
+    "conflicts": [
+      "Neurodivarsity and dyslexia communication tools already provide plain-language support."
+    ]
+  },
+  "next_prompt": "Continue to the next research round."
+}

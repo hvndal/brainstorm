@@ -1,0 +1,48 @@
+{
+  "round": 25,
+  "stage": "research_round",
+  "research_result": {
+    "id": "high-stakes-safety",
+    "title": "High-stakes domain safety assistant",
+    "problem": "Medical, legal, and financial advice can be harmful when wrong."
+  },
+  "keyword_evidence": [
+    {
+      "query": "High-stakes domain safety assistant",
+      "source": "https://medicalai.law/expert-fields"
+    }
+  ],
+  "competitor_check": "MedLegal AI and regulated-industry guidance already cover verifiable AI and expert review.",
+  "score": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.65
+  },
+  "decision": "reject",
+  "open_questions": [
+    "Can this be differentiated from existing products?"
+  ],
+  "sources": [
+    {
+      "title": "MedLegal AI verifiable AI",
+      "url": "https://medicalai.law/expert-fields"
+    }
+  ],
+  "assumptions": [
+    "US market and web evidence; scores are heuristic.",
+    "APIs are allowed.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Demand and willingness-to-pay are not verified."
+    ],
+    "conflicts": [
+      "MedLegal AI and regulated-industry guidance already cover verifiable AI and expert review."
+    ]
+  },
+  "next_prompt": "Continue to the next research round."
+}
