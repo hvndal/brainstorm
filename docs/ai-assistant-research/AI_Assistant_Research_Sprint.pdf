@@ -1,0 +1,516 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R] /Count 13 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 2854 >>
+stream
+BT /F2 24 Tf 1 0 0 1 54 708 Tm (AI Assistant Research Sprint) Tj ET
+BT /F1 13 Tf 1 0 0 1 54 690 Tm (Five provisional iOS app blueprints) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 669 Tm (37 research rounds | 5 provisional candidates | APIs allowed) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 655 Tm (This PDF is a readable summary of the research library. It is not an app implementation and does) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 641 Tm (not claim a validated winning product.) Tj ET
+BT /F2 16 Tf 1 0 0 1 54 612 Tm (Executive summary) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 595 Tm (The sprint focused on ambitious AI assistants that solve real LLM problems: hallucination, stale) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 581 Tm (information, weak reasoning, privacy, accessibility, unsafe automation, memory lock-in, and vendor) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 567 Tm (dependence.) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 553 Tm (The strongest remaining directions are provisional blueprints because each still has adjacent) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 539 Tm (competitors or unvalidated demand. Scores are heuristic research aids, not market validation.) Tj ET
+BT /F2 16 Tf 1 0 0 1 54 510 Tm (Candidate comparison) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 493 Tm (ClaimGround | score 7.4 | Every claim comes with clickable evidence and a support verdict.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 479 Tm (PlanCheck multi-step plan validator | score 7.55 | Compile plans into checkable steps before) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 465 Tm (anything runs.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 451 Tm (SwiftLens SwiftUI accessibility review | score 7.2 | Find accessibility issues in SwiftUI code) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 437 Tm (and get patch-ready fixes.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 423 Tm (Uncertain calibrated confidence assistant | score 7.2 | Know when an answer is uncertain and) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 409 Tm (why.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 395 Tm (MemoryPort unified AI memory portability | score 7.05 | Take your AI memory with you: inspect,) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 381 Tm (edit, export, and import it.) Tj ET
+BT /F2 16 Tf 1 0 0 1 54 352 Tm (Important caveats) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 335 Tm (Demand and willingness-to-pay are not verified by the available evidence.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 321 Tm (Adjacent products exist for every candidate; differentiation is a hypothesis to test.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 307 Tm (API-based implementations are allowed; offline operation is not required.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 293 Tm (Localization and internationalization remain out of scope.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 279 Tm (Full prompts, structured results, sources, assumptions, cross-checks, and next prompts are in) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 265 Tm (docs/ai-assistant-research/rounds/.) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 30 Tm (AI Assistant Research Sprint | Page 1 of 13) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 2462 >>
+stream
+BT /F2 16 Tf 1 0 0 1 54 716 Tm (ClaimGround) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 692 Tm (Idea ID: claim-ground) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 678 Tm (Decision: provisional_keep) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 664 Tm (Problem: LLMs hallucinate and citations can be wrong; claims need claim-level evidence checks.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 641 Tm (Scores) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 617 Tm (Demand: 8) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 603 Tm (Competition: 5) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 589 Tm (Monetization: 8) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 575 Tm (Differentiation: 8) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 561 Tm (Strategic Fit: 8) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 547 Tm (Total: 7.4) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 524 Tm (Target user) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 500 Tm (Researchers, lawyers, journalists, and students who need verifiable answers.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 477 Tm (Value proposition) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 453 Tm (Every claim comes with clickable evidence and a support verdict.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 430 Tm (Differentiation) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 406 Tm (Claim-level evidence graph, source-quality scoring, contradiction detection, and exportable cited) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 392 Tm (answers.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 369 Tm (Onboarding) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 345 Tm (Upload documents or paste a question, choose sources, and review claim-by-claim evidence.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 322 Tm (Visual design) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 298 Tm (Calm high-contrast interface with clear citation colors and accessible text.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 275 Tm (Art direction) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 251 Tm (Neutral, precise, and free of distracting graphics.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 228 Tm (Monetization) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 204 Tm (Freemium with pro team plans and enterprise audit exports.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 181 Tm (API architecture) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 157 Tm (Web search and PDF APIs -> chunking/embeddings -> claim extraction -> source retrieval ->) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 143 Tm (claim-source matching -> verdicts -> UI/export.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 120 Tm (Safety) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 96 Tm (No legal or medical advice; require human review, cite sources, and flag uncertainty.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 73 Tm (Evaluation) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 30 Tm (AI Assistant Research Sprint | Page 2 of 13) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1020 >>
+stream
+BT /F1 10 Tf 1 0 0 1 54 724 Tm (PARCEL-style claim benchmarks, citation precision/recall, hallucination rate, and user correction) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 710 Tm (rate.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 687 Tm (Core screens) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 663 Tm (Ask) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 649 Tm (Evidence map) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 635 Tm (Source checker) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 621 Tm (Export) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 598 Tm (User flow) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 574 Tm (1. Ask) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 560 Tm (2. Draft claims) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 546 Tm (3. Inspect evidence per claim) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 532 Tm (4. Verify or correct) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 518 Tm (5. Export cited answer) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 495 Tm (Sources) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 471 Tm (PARCEL claim-level hallucination benchmark \(https://arxiv.org/html/2610.10971v1\)) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 30 Tm (AI Assistant Research Sprint | Page 3 of 13) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 2504 >>
+stream
+BT /F2 16 Tf 1 0 0 1 54 716 Tm (PlanCheck multi-step plan validator) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 692 Tm (Idea ID: plan-check) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 678 Tm (Decision: provisional_keep) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 664 Tm (Problem: AI agents lose constraints, dependencies, and ordering during execution.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 641 Tm (Scores) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 617 Tm (Demand: 8) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 603 Tm (Competition: 5) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 589 Tm (Monetization: 8) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 575 Tm (Differentiation: 8) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 561 Tm (Strategic Fit: 9) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 547 Tm (Total: 7.55) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 524 Tm (Target user) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 500 Tm (Developers, operations teams, and AI agent builders.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 477 Tm (Value proposition) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 453 Tm (Compile plans into checkable steps before anything runs.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 430 Tm (Differentiation) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 406 Tm (Deterministic plan compiler, constraint validator, approval gates, and immutable run logs.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 383 Tm (Onboarding) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 359 Tm (Describe the goal and constraints, review the generated plan graph, then approve execution.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 336 Tm (Visual design) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 312 Tm (Technical interface with a clear plan graph, status colors, and accessible labels.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 289 Tm (Art direction) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 265 Tm (Dark developer aesthetic with minimal decoration.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 242 Tm (Monetization) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 218 Tm (Developer subscription with usage-based pricing and enterprise audit plans.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 195 Tm (API architecture) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 171 Tm (Goal parser -> planner -> constraint compiler -> validator -> approval gateway -> executor ->) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 157 Tm (event log.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 134 Tm (Safety) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 110 Tm (No execution before approval; use sandboxes, least privilege, and immutable logs.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 87 Tm (Evaluation) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 63 Tm (Invalid-plan detection rate, constraint violation rate, retry success, and approval coverage.) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 30 Tm (AI Assistant Research Sprint | Page 4 of 13) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 974 >>
+stream
+BT /F2 12 Tf 1 0 0 1 54 722 Tm (Core screens) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 698 Tm (Goal) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 684 Tm (Plan graph) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 670 Tm (Validation) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 656 Tm (Approval) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 642 Tm (Run log) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 619 Tm (User flow) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 595 Tm (1. Goal) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 581 Tm (2. Generate plan) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 567 Tm (3. Validate dependencies) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 553 Tm (4. Approve) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 539 Tm (5. Execute steps) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 525 Tm (6. Log results) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 511 Tm (7. Retry invalid steps) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 488 Tm (Sources) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 464 Tm (PlanCompiler deterministic architecture \(https://arxiv.org/html/2604.13092\)) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 30 Tm (AI Assistant Research Sprint | Page 5 of 13) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 2442 >>
+stream
+BT /F2 16 Tf 1 0 0 1 54 716 Tm (SwiftLens SwiftUI accessibility review) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 692 Tm (Idea ID: swift-lens) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 678 Tm (Decision: provisional_keep) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 664 Tm (Problem: SwiftUI is not accessible by default and developers miss issues.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 641 Tm (Scores) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 617 Tm (Demand: 8) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 603 Tm (Competition: 4) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 589 Tm (Monetization: 7) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 575 Tm (Differentiation: 9) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 561 Tm (Strategic Fit: 8) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 547 Tm (Total: 7.2) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 524 Tm (Target user) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 500 Tm (iOS developers and accessibility-minded product teams.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 477 Tm (Value proposition) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 453 Tm (Find accessibility issues in SwiftUI code and get patch-ready fixes.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 430 Tm (Differentiation) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 406 Tm (Static SwiftUI analysis, Apple HIG rules, patch-ready snippets, and accessibility test checklists.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 383 Tm (Onboarding) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 359 Tm (Add Swift files or a project, choose accessibility rules, and review prioritized issues.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 336 Tm (Visual design) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 312 Tm (Developer-friendly interface with clear severity levels and an accessible UI itself.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 289 Tm (Art direction) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 265 Tm (Dark and light developer themes with minimal decoration.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 242 Tm (Monetization) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 218 Tm (Indie pro subscription with team and enterprise licenses.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 195 Tm (API architecture) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 171 Tm (Swift parser -> rule engine -> patch generator -> test runner -> report export; local or cloud) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 157 Tm (APIs allowed.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 134 Tm (Safety) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 110 Tm (No automated app changes without review; require tests and do not claim linting guarantees) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 96 Tm (accessibility.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 73 Tm (Evaluation) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 30 Tm (AI Assistant Research Sprint | Page 6 of 13) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 1098 >>
+stream
+BT /F1 10 Tf 1 0 0 1 54 724 Tm (Issue precision/recall, patch compile rate, VoiceOver test pass rate, and developer adoption.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 701 Tm (Core screens) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 677 Tm (Project) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 663 Tm (Issues) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 649 Tm (Fix preview) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 635 Tm (Test checklist) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 612 Tm (User flow) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 588 Tm (1. Add code) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 574 Tm (2. Analyze) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 560 Tm (3. Review issues) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 546 Tm (4. Apply patch) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 532 Tm (5. Run VoiceOver and Dynamic Type tests) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 518 Tm (6. Export report) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 495 Tm (Sources) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 471 Tm (Deque SwiftUI accessibility guidance) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 457 Tm (\(https://www.deque.com/blog/swiftui-accessibility-goodies-gotchas-part-1/\)) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 30 Tm (AI Assistant Research Sprint | Page 7 of 13) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 2411 >>
+stream
+BT /F2 16 Tf 1 0 0 1 54 716 Tm (Uncertain calibrated confidence assistant) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 692 Tm (Idea ID: uncertain) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 678 Tm (Decision: provisional_keep) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 664 Tm (Problem: LLMs are overconfident and hide uncertainty.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 641 Tm (Scores) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 617 Tm (Demand: 8) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 603 Tm (Competition: 5) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 589 Tm (Monetization: 7) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 575 Tm (Differentiation: 8) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 561 Tm (Strategic Fit: 8) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 547 Tm (Total: 7.2) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 524 Tm (Target user) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 500 Tm (Analysts, educators, high-stakes decision-makers, and AI product teams.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 477 Tm (Value proposition) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 453 Tm (Know when an answer is uncertain and why.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 430 Tm (Differentiation) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 406 Tm (Calibrated confidence, evidence-quality scoring, alternative interpretations, and deliberate) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 392 Tm (abstention.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 369 Tm (Onboarding) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 345 Tm (Connect an assistant or paste an answer, then inspect confidence, evidence, and alternatives.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 322 Tm (Visual design) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 298 Tm (Clear confidence indicators with text and color, avoiding misleading precision.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 275 Tm (Art direction) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 251 Tm (Neutral, transparent, and free of false precision.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 228 Tm (Monetization) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 204 Tm (API/SDK subscription for product teams and pro plans for analysts.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 181 Tm (API architecture) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 157 Tm (Input answer and evidence -> calibration model -> evidence scorer -> alternative generator ->) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 143 Tm (explanation UI/API.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 120 Tm (Safety) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 96 Tm (Confidence is heuristic rather than a probability; require sources and allow abstention.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 73 Tm (Evaluation) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 30 Tm (AI Assistant Research Sprint | Page 8 of 13) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Length 1090 >>
+stream
+BT /F1 10 Tf 1 0 0 1 54 724 Tm (Calibration error, abstention precision, user trust, and high-stakes error rate.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 701 Tm (Core screens) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 677 Tm (Answer) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 663 Tm (Confidence) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 649 Tm (Evidence) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 635 Tm (Alternatives) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 621 Tm (Abstain) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 598 Tm (User flow) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 574 Tm (1. Answer) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 560 Tm (2. Confidence breakdown) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 546 Tm (3. Explore alternatives) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 532 Tm (4. Request more sources or abstain) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 518 Tm (5. Export explanation) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 495 Tm (Sources) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 471 Tm (MIT teaching AI to say I am not sure) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 457 Tm (\(https://news.mit.edu/2026/teaching-ai-models-to-say-im-not-sure-0422\)) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 30 Tm (AI Assistant Research Sprint | Page 9 of 13) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 21 0 R >>
+endobj
+23 0 obj
+<< /Length 2537 >>
+stream
+BT /F2 16 Tf 1 0 0 1 54 716 Tm (MemoryPort unified AI memory portability) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 692 Tm (Idea ID: memory-port) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 678 Tm (Decision: provisional_keep) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 664 Tm (Problem: AI memories are locked into individual providers.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 641 Tm (Scores) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 617 Tm (Demand: 8) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 603 Tm (Competition: 5) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 589 Tm (Monetization: 7) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 575 Tm (Differentiation: 8) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 561 Tm (Strategic Fit: 7) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 547 Tm (Total: 7.05) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 524 Tm (Target user) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 500 Tm (Privacy-conscious power users, researchers, and teams switching assistants.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 477 Tm (Value proposition) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 453 Tm (Take your AI memory with you: inspect, edit, export, and import it.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 430 Tm (Differentiation) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 406 Tm (Unified memory graph across providers, user-controlled edits and deletions, open export formats,) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 392 Tm (and provider connectors where available.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 369 Tm (Onboarding) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 345 Tm (Connect providers or upload exports, review the memory graph, and choose what to keep, change, or) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 331 Tm (delete.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 308 Tm (Visual design) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 284 Tm (Clear privacy controls, simple memory cards, and accessible text.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 261 Tm (Art direction) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 237 Tm (Calm, trustworthy, and free of dark patterns.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 214 Tm (Monetization) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 190 Tm (Free basic export with pro unified sync and enterprise data portability.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 167 Tm (API architecture) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 143 Tm (Provider connectors and export parsers -> memory graph -> edit/delete rules -> open) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 129 Tm (JSON/CSV/Markdown export -> import adapter.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 106 Tm (Safety) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 82 Tm (No hidden memory sharing; require approval before import/export and respect provider terms.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 59 Tm (Evaluation) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 30 Tm (AI Assistant Research Sprint | Page 10 of 13) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 23 0 R >>
+endobj
+25 0 obj
+<< /Length 1050 >>
+stream
+BT /F1 10 Tf 1 0 0 1 54 724 Tm (Export completeness, import success, deletion verification, and user trust.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 701 Tm (Core screens) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 677 Tm (Memory graph) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 663 Tm (Edit) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 649 Tm (Export) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 635 Tm (Import) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 621 Tm (Privacy) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 598 Tm (User flow) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 574 Tm (1. Connect) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 560 Tm (2. Review memories) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 546 Tm (3. Edit or delete) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 532 Tm (4. Export open format) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 518 Tm (5. Import into new assistant) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 504 Tm (6. Verify) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 481 Tm (Sources) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 457 Tm (Can you export your AI memory \(https://mypenny.ai/blog/can-you-export-your-ai-memory\)) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 30 Tm (AI Assistant Research Sprint | Page 11 of 13) Tj ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 25 0 R >>
+endobj
+27 0 obj
+<< /Length 5134 >>
+stream
+BT /F2 16 Tf 1 0 0 1 54 716 Tm (Appendix: 37-round decision log) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 699 Tm (Condensed decision trail. The JSON files contain the complete structured records and source lists.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 678 Tm (Round 1: ClaimGround - provisional_keep. Direct legal research products exist, but a general) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 664 Tm (claim-level evidence graph with support verdicts and contradiction detection remains) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 650 Tm (differentiated.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 636 Tm (Round 2: Real-time fact-checking assistant - reject. VerifEye, Whisp, and Manus already provide) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 622 Tm (live fact-checking workflows.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 608 Tm (Round 3: Long-document QA with page citations - reject. LongCite and existing long-document) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 594 Tm (prompting products already cover page-level citations.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 580 Tm (Round 4: Deterministic math verifier - reject. QWED, Apify math tools, and deterministic) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 566 Tm (calculator engines already cover verification.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 552 Tm (Round 5: PlanCheck multi-step plan validator - provisional_keep. Planner/executor/validator) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 538 Tm (GitHub agents exist, but a polished deterministic plan compiler with approval gates remains) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 524 Tm (differentiated.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 510 Tm (Round 6: Private on-device AI assistant - reject. Layla, Secret AI, and On Device AI already) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 496 Tm (provide private local assistants.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 482 Tm (Round 7: Offline-first AI assistant with sync - reject. Layla and offline AI agent projects) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 468 Tm (already cover offline operation and sync queues.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 454 Tm (Round 8: Multimodal document assistant with human verification - reject. Mistral OCR and human) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 440 Tm (verification services already cover document intelligence and review.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 426 Tm (Round 9: Meeting audio assistant with speaker attribution - reject. Otter and AssemblyAI already) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 412 Tm (cover transcription, speaker labels, and action items.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 398 Tm (Round 10: Video timestamped summary assistant - reject. Wayin, Video Highlight, and Decopy) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 384 Tm (already provide timestamped video summaries.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 370 Tm (Round 11: Dyslexia learning assistant - reject. ASTI, Yeschat, and DyslexIA already provide) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 356 Tm (audio, simplified text, and visual supports.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 342 Tm (Round 12: SwiftLens SwiftUI accessibility review - provisional_keep. Agent skills and guides) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 328 Tm (exist, but no polished dedicated SwiftUI accessibility review app was found.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 314 Tm (Round 13: No-code API integration assistant - reject. n8n and Approve AI already provide) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 300 Tm (workflow automation and approval steps.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 286 Tm (Round 14: Human-in-the-loop approval assistant - reject. Microsoft, StackAI, and QueryNow) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 272 Tm (already document and provide approval workflows.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 258 Tm (Round 15: AI action audit log assistant - reject. Nylas CLI and DPC Pro already provide AI) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 244 Tm (action audit logs.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 230 Tm (Round 16: Uncertain calibrated confidence assistant - provisional_keep. Uncertainty signals and) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 216 Tm (calibration research exist, but a general explainability layer with alternatives and abstention) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 202 Tm (remains differentiated.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 188 Tm (Round 17: Structured data extraction with schema validation - reject. Botminds and AliceLabs) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 174 Tm (already provide schema-constrained extraction and validation.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 160 Tm (Round 18: Code execution sandbox assistant - reject. CodeSandbox, TestMu, and Bunnyshell already) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 146 Tm (cover sandboxed coding environments.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 132 Tm (Round 19: Real-time API data assistant - reject. Exa and FinancialDatasets already provide) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 118 Tm (real-time data APIs for agents.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 104 Tm (Round 20: AI memory edit and delete controls - reject. Provider memory management guides and) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 90 Tm (Mem0 already cover memory editing and deletion.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 76 Tm (Round 21: Brand voice consistency assistant - reject. Jasper and HubSpot already provide brand) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 62 Tm (voice management.) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 30 Tm (AI Assistant Research Sprint | Page 12 of 13) Tj ET
+endstream
+endobj
+28 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 27 0 R >>
+endobj
+29 0 obj
+<< /Length 3607 >>
+stream
+BT /F1 10 Tf 1 0 0 1 68 724 Tm (Round 22: Multi-agent collaboration assistant - reject. Kimi and Bloome already provide) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 710 Tm (multi-agent collaboration in one chat.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 696 Tm (Round 23: AI evaluation feedback assistant - reject. Canny and Productboard already provide AI) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 682 Tm (feedback and evaluation tooling.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 668 Tm (Round 24: AI decision explainability assistant - reject. DecisionRules and MIT Lincoln) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 654 Tm (Laboratory already cover explainable AI decision support.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 640 Tm (Round 25: High-stakes domain safety assistant - reject. MedLegal AI and regulated-industry) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 626 Tm (guidance already cover verifiable AI and expert review.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 612 Tm (Round 26: Difficult conversation roleplay coach - reject. Coachello, VirtualSpeech, and) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 598 Tm (MetaCoach already provide AI roleplay practice.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 584 Tm (Round 27: Neurodivergent communication assistant - reject. Neurodivarsity and dyslexia) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 570 Tm (communication tools already provide plain-language support.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 556 Tm (Round 28: Accessible document converter - reject. Helperbird and Speechify already provide) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 542 Tm (accessible reading and conversion tools.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 528 Tm (Round 29: AI cost and latency optimizer - reject. Inworld and MindStudio already provide model) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 514 Tm (routing for cost and latency optimization.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 500 Tm (Round 30: Vendor-neutral model gateway - reject. Model-gateway projects and Kilo already provide) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 486 Tm (vendor-neutral routing.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 472 Tm (Round 31: Unified AI data portability assistant - reject. Export guides and Mem0 already cover) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 458 Tm (memory export and portability.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 444 Tm (Round 32: On-device model selection assistant - reject. On Device AI and Extentos already) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 430 Tm (provide device-fit model selection.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 416 Tm (Round 33: Real-world action assistant with API approvals - reject. AgentDraft and existing) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 402 Tm (email/calendar assistants already provide approved actions.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 388 Tm (Round 34: Cross-app workflow automation assistant - reject. Zapier and Adobe Firefly already) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 374 Tm (provide cross-app workflow automation.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 360 Tm (Round 35: Source-quality browser assistant - reject. FactSentinel and BBC research already cover) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 346 Tm (source and claim review.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 332 Tm (Round 36: Low-vision image description assistant - reject. Visaria, Envision, and Seeing AI) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 318 Tm (already provide image description and text-to-speech.) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 304 Tm (Round 37: MemoryPort unified AI memory portability - provisional_keep. Export guides and Mem0) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 290 Tm (exist, but a unified cross-provider memory graph with edit, delete, export, and import controls) Tj ET
+BT /F1 10 Tf 1 0 0 1 68 276 Tm (remains differentiated.) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 30 Tm (AI Assistant Research Sprint | Page 13 of 13) Tj ET
+endstream
+endobj
+30 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 29 0 R >>
+endobj
+xref
+0 31
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000199 00000 n 
+0000000269 00000 n 
+0000000344 00000 n 
+0000003249 00000 n 
+0000003385 00000 n 
+0000005898 00000 n 
+0000006034 00000 n 
+0000007105 00000 n 
+0000007242 00000 n 
+0000009798 00000 n 
+0000009936 00000 n 
+0000010961 00000 n 
+0000011099 00000 n 
+0000013593 00000 n 
+0000013731 00000 n 
+0000014881 00000 n 
+0000015019 00000 n 
+0000017482 00000 n 
+0000017620 00000 n 
+0000018762 00000 n 
+0000018900 00000 n 
+0000021489 00000 n 
+0000021627 00000 n 
+0000022729 00000 n 
+0000022867 00000 n 
+0000028053 00000 n 
+0000028191 00000 n 
+0000031850 00000 n 
+trailer
+<< /Size 31 /Root 1 0 R >>
+startxref
+31988
+%%EOF
