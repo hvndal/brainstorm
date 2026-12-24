@@ -1,0 +1,48 @@
+{
+  "round": 10,
+  "stage": "research_round",
+  "research_result": {
+    "id": "video-chapters",
+    "title": "Video timestamped summary assistant",
+    "problem": "Long videos are hard to consume."
+  },
+  "keyword_evidence": [
+    {
+      "query": "Video timestamped summary assistant",
+      "source": "https://wayin.ai/tools/video-summarizer/"
+    }
+  ],
+  "competitor_check": "Wayin, Video Highlight, and Decopy already provide timestamped video summaries.",
+  "score": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.65
+  },
+  "decision": "reject",
+  "open_questions": [
+    "Can this be differentiated from existing products?"
+  ],
+  "sources": [
+    {
+      "title": "Wayin video summarizer",
+      "url": "https://wayin.ai/tools/video-summarizer/"
+    }
+  ],
+  "assumptions": [
+    "US market and web evidence; scores are heuristic.",
+    "APIs are allowed.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Demand and willingness-to-pay are not verified."
+    ],
+    "conflicts": [
+      "Wayin, Video Highlight, and Decopy already provide timestamped video summaries."
+    ]
+  },
+  "next_prompt": "Continue to the next research round."
+}

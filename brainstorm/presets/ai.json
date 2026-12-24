@@ -1,0 +1,33 @@
+{
+  "id": "ai",
+  "name": "AI software products",
+  "description": "iOS opportunities where AI improves a specific workflow, decision, or creative task.",
+  "markets": [
+    "AI tools for independent developers",
+    "AI assistants for students and researchers",
+    "AI tools for creators and small businesses"
+  ],
+  "audiences": [
+    "independent developers",
+    "students and researchers",
+    "creators and small business owners"
+  ],
+  "seed_keywords": [
+    "AI note taker",
+    "AI research assistant",
+    "AI coding companion",
+    "AI content repurposing"
+  ],
+  "monetization_models": [
+    "free with usage limits",
+    "freemium subscription",
+    "usage-based pricing",
+    "one-time purchase"
+  ],
+  "constraints": [
+    "Favor AI workflows that save time or reduce errors on iOS.",
+    "Do not assume model quality, demand, or pricing without evidence.",
+    "Ignore localization and internationalization."
+  ],
+  "instructions": "Explore focused AI niches rather than generic chatbot apps."
+}

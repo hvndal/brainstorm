@@ -1,0 +1,48 @@
+{
+  "round": 23,
+  "stage": "research_round",
+  "research_result": {
+    "id": "feedback-eval",
+    "title": "AI evaluation feedback assistant",
+    "problem": "AI products lack structured evaluation loops."
+  },
+  "keyword_evidence": [
+    {
+      "query": "AI evaluation feedback assistant",
+      "source": "https://www.productboard.com/blog/ai-evals-for-product-managers/"
+    }
+  ],
+  "competitor_check": "Canny and Productboard already provide AI feedback and evaluation tooling.",
+  "score": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.65
+  },
+  "decision": "reject",
+  "open_questions": [
+    "Can this be differentiated from existing products?"
+  ],
+  "sources": [
+    {
+      "title": "Productboard AI evals",
+      "url": "https://www.productboard.com/blog/ai-evals-for-product-managers/"
+    }
+  ],
+  "assumptions": [
+    "US market and web evidence; scores are heuristic.",
+    "APIs are allowed.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Demand and willingness-to-pay are not verified."
+    ],
+    "conflicts": [
+      "Canny and Productboard already provide AI feedback and evaluation tooling."
+    ]
+  },
+  "next_prompt": "Continue to the next research round."
+}

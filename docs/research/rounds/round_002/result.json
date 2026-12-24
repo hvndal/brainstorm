@@ -1,0 +1,976 @@
+{
+  "stage": "verify_search_demand",
+  "research_result": "Verify search demand and keyword evidence",
+  "keyword_evidence": [
+    {
+      "keyword": "photophobia restaurant",
+      "app_store_results": 147
+    },
+    {
+      "keyword": "sensory friendly restaurant",
+      "app_store_results": 148
+    },
+    {
+      "keyword": "migraine friendly restaurant",
+      "app_store_results": 154
+    },
+    {
+      "keyword": "food bank inventory app",
+      "app_store_results": 180
+    },
+    {
+      "keyword": "community fridge inventory",
+      "app_store_results": 182
+    },
+    {
+      "keyword": "offline pantry inventory",
+      "app_store_results": 188
+    },
+    {
+      "keyword": "voice pantry app",
+      "app_store_results": 163
+    },
+    {
+      "keyword": "voice grocery list",
+      "app_store_results": 171
+    },
+    {
+      "keyword": "hands free pantry",
+      "app_store_results": 187
+    },
+    {
+      "keyword": "medication caregiver",
+      "app_store_results": 188
+    },
+    {
+      "keyword": "subscription tracker",
+      "app_store_results": 197
+    },
+    {
+      "keyword": "bill negotiation app",
+      "app_store_results": 173
+    },
+    {
+      "keyword": "pantry expiry",
+      "app_store_results": 196
+    },
+    {
+      "keyword": "food waste tracker",
+      "app_store_results": 191
+    },
+    {
+      "keyword": "dyslexia voice journal",
+      "app_store_results": 185
+    },
+    {
+      "keyword": "AI meeting notes dyslexia",
+      "app_store_results": 182
+    },
+    {
+      "keyword": "home maintenance log",
+      "app_store_results": 193
+    },
+    {
+      "keyword": "tenant maintenance request",
+      "app_store_results": 182
+    },
+    {
+      "keyword": "digital legacy app",
+      "app_store_results": 171
+    },
+    {
+      "keyword": "digital estate planner",
+      "app_store_results": 182
+    },
+    {
+      "keyword": "accessible cooking app",
+      "app_store_results": 185
+    },
+    {
+      "keyword": "low vision cooking",
+      "app_store_results": 171
+    },
+    {
+      "keyword": "pet medication reminder",
+      "app_store_results": 191
+    },
+    {
+      "keyword": "pet pill tracker",
+      "app_store_results": 189
+    },
+    {
+      "keyword": "home canning log",
+      "app_store_results": 171
+    },
+    {
+      "keyword": "restaurant food waste tracker",
+      "app_store_results": 183
+    },
+    {
+      "keyword": "tool library app",
+      "app_store_results": 169
+    },
+    {
+      "keyword": "makerspace booking app",
+      "app_store_results": 179
+    },
+    {
+      "keyword": "3d printing filament tracker",
+      "app_store_results": 187
+    },
+    {
+      "keyword": "filament inventory app",
+      "app_store_results": 184
+    },
+    {
+      "keyword": "film development log",
+      "app_store_results": 182
+    },
+    {
+      "keyword": "darkroom log app",
+      "app_store_results": 173
+    },
+    {
+      "keyword": "pottery kiln log",
+      "app_store_results": 173
+    },
+    {
+      "keyword": "ceramics glaze tracker",
+      "app_store_results": 188
+    },
+    {
+      "keyword": "coffee roast log",
+      "app_store_results": 195
+    },
+    {
+      "keyword": "fermentation tracker",
+      "app_store_results": 194
+    },
+    {
+      "keyword": "beekeeping hive log",
+      "app_store_results": 173
+    }
+  ],
+  "competitor_check": [
+    {
+      "niche_id": "visual-comfort-venue-guide",
+      "competitors": [
+        {
+          "name": "SpectrumScan",
+          "note": "Crowdsourced real-time light and sound data"
+        },
+        {
+          "name": "HushMap",
+          "note": "Noise, crowd density, and lighting reports"
+        },
+        {
+          "name": "KultureCity",
+          "note": "Sensory-inclusive certified venues"
+        },
+        {
+          "name": "Atly",
+          "note": "General need-based venue search including quiet cafes"
+        }
+      ]
+    },
+    {
+      "niche_id": "offline-community-pantry",
+      "competitors": [
+        {
+          "name": "FridgeFinder",
+          "note": "Native community-fridge map, inventory, and volunteer coordination; only 2 ratings"
+        },
+        {
+          "name": "Food Pantry Helper",
+          "note": "Cloud-based pantry management"
+        },
+        {
+          "name": "PantrySoft",
+          "note": "Cloud pantry management"
+        },
+        {
+          "name": "PantryLink",
+          "note": "Android offline logging"
+        }
+      ]
+    },
+    {
+      "niche_id": "low-vision-voice-pantry",
+      "competitors": [
+        {
+          "name": "Grocery Pal",
+          "note": "VoiceOver-friendly grocery lists"
+        },
+        {
+          "name": "Well Stockd",
+          "note": "Voice-filled pantry inventory"
+        },
+        {
+          "name": "FoodShiner",
+          "note": "Bluetooth hands-free barcode scanning"
+        },
+        {
+          "name": "Pantryly",
+          "note": "Hands-free cooking"
+        }
+      ]
+    },
+    {
+      "niche_id": "medication-caregiver",
+      "competitors": [
+        {
+          "name": "Hero",
+          "rating": "4.7/5 from 11,067 ratings"
+        },
+        {
+          "name": "Medisafe",
+          "rating": "4.71/5 from 101,734 ratings"
+        }
+      ]
+    },
+    {
+      "niche_id": "subscription-tracker",
+      "competitors": [
+        {
+          "name": "Rocket Money",
+          "rating": "4.47/5 from 418,083 ratings"
+        },
+        {
+          "name": "Bobby",
+          "rating": "4.75/5 from 8,061 ratings"
+        },
+        {
+          "name": "Billshark",
+          "note": "Bill negotiation service"
+        },
+        {
+          "name": "Pricecut",
+          "note": "Bill negotiation service"
+        }
+      ]
+    },
+    {
+      "niche_id": "pantry-food-waste",
+      "competitors": [
+        {
+          "name": "FoodShiner",
+          "rating": "4.59/5 from 157 ratings"
+        },
+        {
+          "name": "NoWaste",
+          "rating": "4.18/5 from 764 ratings"
+        },
+        {
+          "name": "My Pantry Tracker",
+          "note": "Barcode inventory"
+        }
+      ]
+    },
+    {
+      "niche_id": "dyslexia-voice-journal",
+      "competitors": [
+        {
+          "name": "Voice Dream",
+          "rating": "4.49/5 from 14,631 ratings"
+        },
+        {
+          "name": "NaturalReader",
+          "rating": "4.55/5 from 9,385 ratings"
+        },
+        {
+          "name": "Audio Diary",
+          "rating": "4.85/5 from 334 ratings"
+        },
+        {
+          "name": "Hedy",
+          "note": "AI note-taking for learning differences"
+        }
+      ]
+    },
+    {
+      "niche_id": "tenant-maintenance-log",
+      "competitors": [
+        {
+          "name": "Resident Center",
+          "rating": "4.78/5 from 162,535 ratings"
+        },
+        {
+          "name": "TurboTenant Resident",
+          "rating": "4.61/5 from 6,958 ratings"
+        },
+        {
+          "name": "door.lease",
+          "note": "Maintenance photos and timelines"
+        }
+      ]
+    },
+    {
+      "niche_id": "digital-legacy-planner",
+      "competitors": [
+        {
+          "name": "Tripple",
+          "rating": "4.78/5 from 18 ratings"
+        },
+        {
+          "name": "Beneficiary Plan",
+          "note": "Assets and beneficiaries"
+        },
+        {
+          "name": "DGLegacy",
+          "note": "Digital legacy planning"
+        }
+      ]
+    },
+    {
+      "niche_id": "accessible-cooking",
+      "competitors": [
+        {
+          "name": "Cookie Voice Recipes",
+          "note": "Voice-controlled accessible recipes"
+        },
+        {
+          "name": "Scran",
+          "note": "Neurodivergent-friendly recipe simplification"
+        },
+        {
+          "name": "Be My Eyes",
+          "rating": "4.78/5 from 11,415 ratings"
+        }
+      ]
+    },
+    {
+      "niche_id": "pet-medication",
+      "competitors": [
+        {
+          "name": "Pet Care & Medication Tracker",
+          "rating": "4.91/5 from 11 ratings"
+        },
+        {
+          "name": "Pet Med Minder",
+          "note": "Weight-based dosage calculator"
+        },
+        {
+          "name": "Pet Pill Reminder",
+          "note": "Dose history and vet reports"
+        }
+      ]
+    },
+    {
+      "niche_id": "home-canning",
+      "competitors": [
+        {
+          "name": "Can It",
+          "note": "Inventory, recipes, and batch tracking"
+        },
+        {
+          "name": "Jarred",
+          "note": "Canning journal and pantry"
+        },
+        {
+          "name": "Seal",
+          "note": "USDA-cited safety and processing times"
+        }
+      ]
+    },
+    {
+      "niche_id": "restaurant-food-waste",
+      "competitors": [
+        {
+          "name": "Waste Tally",
+          "note": "Restaurant waste logging and cost impact"
+        },
+        {
+          "name": "TablTrak",
+          "note": "Food cost and margin management"
+        },
+        {
+          "name": "Winnow",
+          "note": "AI waste tracking"
+        }
+      ]
+    },
+    {
+      "niche_id": "tool-library",
+      "competitors": [
+        {
+          "name": "Lend Engine",
+          "note": "Tool-library inventory and loans"
+        },
+        {
+          "name": "ToolTrust",
+          "note": "Barcode checkout and memberships"
+        },
+        {
+          "name": "Fabman",
+          "note": "Makerspace booking and access"
+        }
+      ]
+    },
+    {
+      "niche_id": "3d-printing-filament",
+      "competitors": [
+        {
+          "name": "Spoolstock",
+          "rating": "4.56/5 from 131 ratings"
+        },
+        {
+          "name": "Filament Genius",
+          "note": "Spool usage and project costs"
+        },
+        {
+          "name": "PrintMate",
+          "note": "Cost calculator and sales manager"
+        }
+      ]
+    },
+    {
+      "niche_id": "film-development-log",
+      "competitors": [
+        {
+          "name": "DarkroomLog",
+          "note": "Film roll and printing-session logger"
+        },
+        {
+          "name": "FilmLogPro",
+          "note": "Local-first darkroom logbook"
+        },
+        {
+          "name": "The Darkroom app",
+          "note": "Film workflow companion"
+        }
+      ]
+    },
+    {
+      "niche_id": "pottery-kiln-log",
+      "competitors": [
+        {
+          "name": "ClayLab",
+          "rating": "4.63/5 from 374 ratings"
+        },
+        {
+          "name": "GlazeShare",
+          "rating": "4.66/5 from 32 ratings"
+        }
+      ]
+    },
+    {
+      "niche_id": "coffee-roast-log",
+      "competitors": [
+        {
+          "name": "Roastmaster",
+          "note": "Long-term roast history"
+        },
+        {
+          "name": "CrackLog",
+          "note": "Roast curves and batch cards"
+        }
+      ]
+    },
+    {
+      "niche_id": "fermentation-tracker",
+      "competitors": [
+        {
+          "name": "Fermenty",
+          "note": "Fermentation batches and reminders"
+        },
+        {
+          "name": "Fermento",
+          "note": "Journals, cultures, and HACCP logs"
+        }
+      ]
+    },
+    {
+      "niche_id": "beekeeping-hive-log",
+      "competitors": [
+        {
+          "name": "ApiNote",
+          "rating": "4.4/5 from 8 ratings"
+        },
+        {
+          "name": "Beekeeping Diary",
+          "note": "AI hive-condition analysis"
+        }
+      ]
+    }
+  ],
+  "score": {
+    "visual-comfort-venue-guide": {
+      "demand": 7,
+      "competition": 5,
+      "monetization": 6,
+      "differentiation": 5,
+      "strategic_fit": 7,
+      "total": 6.0
+    },
+    "offline-community-pantry": {
+      "demand": 8,
+      "competition": 6,
+      "monetization": 7,
+      "differentiation": 7,
+      "strategic_fit": 8,
+      "total": 7.2
+    },
+    "low-vision-voice-pantry": {
+      "demand": 7,
+      "competition": 5,
+      "monetization": 6,
+      "differentiation": 6,
+      "strategic_fit": 7,
+      "total": 6.2
+    },
+    "medication-caregiver": {
+      "demand": 8,
+      "competition": 2,
+      "monetization": 7,
+      "differentiation": 2,
+      "strategic_fit": 5,
+      "total": 4.95
+    },
+    "subscription-tracker": {
+      "demand": 7,
+      "competition": 2,
+      "monetization": 7,
+      "differentiation": 2,
+      "strategic_fit": 5,
+      "total": 4.7
+    },
+    "pantry-food-waste": {
+      "demand": 8,
+      "competition": 4,
+      "monetization": 7,
+      "differentiation": 4,
+      "strategic_fit": 6,
+      "total": 5.9
+    },
+    "dyslexia-voice-journal": {
+      "demand": 6,
+      "competition": 4,
+      "monetization": 6,
+      "differentiation": 3,
+      "strategic_fit": 6,
+      "total": 5.0
+    },
+    "tenant-maintenance-log": {
+      "demand": 6,
+      "competition": 4,
+      "monetization": 6,
+      "differentiation": 4,
+      "strategic_fit": 6,
+      "total": 5.2
+    },
+    "digital-legacy-planner": {
+      "demand": 5,
+      "competition": 5,
+      "monetization": 7,
+      "differentiation": 4,
+      "strategic_fit": 5,
+      "total": 5.2
+    },
+    "accessible-cooking": {
+      "demand": 7,
+      "competition": 3,
+      "monetization": 6,
+      "differentiation": 3,
+      "strategic_fit": 6,
+      "total": 5.05
+    },
+    "pet-medication": {
+      "demand": 7,
+      "competition": 5,
+      "monetization": 6,
+      "differentiation": 4,
+      "strategic_fit": 6,
+      "total": 5.65
+    },
+    "home-canning": {
+      "demand": 6,
+      "competition": 5,
+      "monetization": 5,
+      "differentiation": 4,
+      "strategic_fit": 5,
+      "total": 5.05
+    },
+    "restaurant-food-waste": {
+      "demand": 7,
+      "competition": 4,
+      "monetization": 8,
+      "differentiation": 4,
+      "strategic_fit": 7,
+      "total": 6.0
+    },
+    "tool-library": {
+      "demand": 6,
+      "competition": 5,
+      "monetization": 6,
+      "differentiation": 4,
+      "strategic_fit": 6,
+      "total": 5.4
+    },
+    "3d-printing-filament": {
+      "demand": 7,
+      "competition": 5,
+      "monetization": 6,
+      "differentiation": 4,
+      "strategic_fit": 6,
+      "total": 5.65
+    },
+    "film-development-log": {
+      "demand": 5,
+      "competition": 5,
+      "monetization": 5,
+      "differentiation": 4,
+      "strategic_fit": 5,
+      "total": 4.8
+    },
+    "pottery-kiln-log": {
+      "demand": 6,
+      "competition": 5,
+      "monetization": 6,
+      "differentiation": 4,
+      "strategic_fit": 6,
+      "total": 5.4
+    },
+    "coffee-roast-log": {
+      "demand": 6,
+      "competition": 5,
+      "monetization": 6,
+      "differentiation": 4,
+      "strategic_fit": 6,
+      "total": 5.4
+    },
+    "fermentation-tracker": {
+      "demand": 6,
+      "competition": 5,
+      "monetization": 6,
+      "differentiation": 4,
+      "strategic_fit": 6,
+      "total": 5.4
+    },
+    "beekeeping-hive-log": {
+      "demand": 6,
+      "competition": 5,
+      "monetization": 6,
+      "differentiation": 4,
+      "strategic_fit": 6,
+      "total": 5.4
+    }
+  },
+  "decision": {
+    "visual-comfort-venue-guide": {
+      "decision": "reject_after_cross_check",
+      "reason": "Lighting and glare venue discovery looked differentiated, but SpectrumScan and HushMap directly cover light, sound, crowds, and venue reports."
+    },
+    "offline-community-pantry": {
+      "decision": "provisional_keep",
+      "reason": "Small pantries and community fridges may need an offline-native iOS workflow for donations, volunteer intake, and privacy-preserving distribution; existing options are mostly cloud/web or direct native apps."
+    },
+    "low-vision-voice-pantry": {
+      "decision": "reject_generic",
+      "reason": "Voice entry and hands-free cooking are requested by users, but grocery lists, voice fills, Bluetooth scanning, and accessible recipe apps already cover adjacent workflows."
+    },
+    "medication-caregiver": {
+      "decision": "reject",
+      "reason": "Hero and Medisafe have very large rating counts and established medication workflows."
+    },
+    "subscription-tracker": {
+      "decision": "reject",
+      "reason": "Rocket Money and Bobby have large installed bases; bill negotiation services also exist."
+    },
+    "pantry-food-waste": {
+      "decision": "reject_generic",
+      "reason": "Food waste is a real problem, but many apps already scan receipts, track expiry, share inventory, and suggest meals."
+    },
+    "dyslexia-voice-journal": {
+      "decision": "reject_generic",
+      "reason": "Voice journaling and AI note-taking for dyslexia already have direct products and strong ratings."
+    },
+    "tenant-maintenance-log": {
+      "decision": "reject_generic",
+      "reason": "Resident portals, deposit documentation apps, and maintenance-request timelines already cover the workflow."
+    },
+    "digital-legacy-planner": {
+      "decision": "reject",
+      "reason": "Tripple, Beneficiary Plan, DGLegacy, and other digital-estate products already cover assets, beneficiaries, and legacy planning."
+    },
+    "accessible-cooking": {
+      "decision": "reject",
+      "reason": "Cookie Voice Recipes, Scran, and Be My Eyes already address accessible recipe import, voice guidance, and low-vision cooking."
+    },
+    "pet-medication": {
+      "decision": "reject",
+      "reason": "Dedicated pet medication apps already cover multiple pets, schedules, dose history, refills, and weight-based dosing."
+    },
+    "home-canning": {
+      "decision": "reject",
+      "reason": "Can It, Jarred, and Seal already cover batch logs, inventory, and USDA-cited canning safety."
+    },
+    "restaurant-food-waste": {
+      "decision": "reject",
+      "reason": "Waste Tally, TablTrak, and Winnow already provide restaurant waste tracking and cost insights."
+    },
+    "tool-library": {
+      "decision": "reject",
+      "reason": "Lend Engine, ToolTrust, vFound, Spacebring, Fabman, and Zipper already cover tool loans, equipment booking, certifications, and memberships."
+    },
+    "3d-printing-filament": {
+      "decision": "reject",
+      "reason": "Spoolstock, Filament Genius, Filament Flow, and PrintMate already cover spool inventory, usage, and project costs."
+    },
+    "film-development-log": {
+      "decision": "reject",
+      "reason": "DarkroomLog, FilmLogPro, The Darkroom app, and other film tools already cover rolls, development sessions, chemistry, and printing records."
+    },
+    "pottery-kiln-log": {
+      "decision": "reject",
+      "reason": "ClayLab and GlazeShare already track pottery pieces, glazes, firings, and studio inventory."
+    },
+    "coffee-roast-log": {
+      "decision": "reject",
+      "reason": "Roastmaster and CrackLog already cover roast history, temperature curves, and batch records."
+    },
+    "fermentation-tracker": {
+      "decision": "reject",
+      "reason": "Fermenty and Fermento already cover batches, timelines, pH, salt percentages, reminders, and exports."
+    },
+    "beekeeping-hive-log": {
+      "decision": "reject",
+      "reason": "ApiNote and Beekeeping Diary already cover inspections, queens, treatments, harvests, and AI-assisted records."
+    }
+  },
+  "open_questions": [
+    "Is there a remaining lighting-specific gap after SpectrumScan and HushMap?",
+    "Would users trust crowdsourced lighting measurements?",
+    "Will small pantries adopt a native offline app instead of spreadsheets or cloud tools?",
+    "Can barcode donation intake and client privacy be simplified enough for volunteers?",
+    "What nonprofit pricing or grant model fits?",
+    "Is there a specific unmet workflow beyond voice grocery lists and hands-free cooking?",
+    "Would blind users prefer inventory, shopping, or recipe guidance?",
+    "Is there a narrower pediatric or pet-specific workflow not covered by existing apps?",
+    "Is there a specific audience or input method not covered by existing pantry apps?",
+    "Are there safety or reliability gaps not covered by existing apps?"
+  ],
+  "sources": [
+    {
+      "title": "PLOS One visual snow prevalence",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0276971"
+    },
+    {
+      "title": "SpectrumScan App Store",
+      "url": "https://apps.apple.com/us/app/spectrumscan/id6746865649"
+    },
+    {
+      "title": "HushMap App Store",
+      "url": "https://apps.apple.com/us/app/hushmap/id6748575846"
+    },
+    {
+      "title": "Light sensitivity daily-life guide",
+      "url": "https://www.lightsensitivity.org/guides/living-with-light-sensitivity/"
+    },
+    {
+      "title": "FridgeFinder App Store",
+      "url": "https://apps.apple.com/us/app/fridgefinder/id6755344724"
+    },
+    {
+      "title": "Food Pantry Helper",
+      "url": "https://www.foodpantryhelper.com/"
+    },
+    {
+      "title": "PantrySoft",
+      "url": "https://pantrysoft.com/"
+    },
+    {
+      "title": "Capterra Oasis Insight review summary",
+      "url": "https://www.capterra.com/p/165737/Oasis-Insight/"
+    },
+    {
+      "title": "NoWaste App Store review requesting voice entry",
+      "url": "https://apps.apple.com/us/app/nowaste-food-inventory-list/id926211004"
+    },
+    {
+      "title": "Grocery Pal accessibility review",
+      "url": "https://afb.org/aw/14/5/15696"
+    },
+    {
+      "title": "Well Stockd voice inventory",
+      "url": "https://www.wellstockd.com/blog/voice-inventory-app"
+    },
+    {
+      "title": "Hero App Store",
+      "url": "https://apps.apple.com/us/app/hero-medication-manager/id1352848484"
+    },
+    {
+      "title": "Medisafe App Store",
+      "url": "https://apps.apple.com/us/app/medisafe-medication-management/id573916946"
+    },
+    {
+      "title": "Rocket Money App Store",
+      "url": "https://apps.apple.com/us/app/rocket-money-bills-budgets/id1130616675"
+    },
+    {
+      "title": "Billshark",
+      "url": "https://www.billshark.com/"
+    },
+    {
+      "title": "Pricecut",
+      "url": "https://www.pricecut.com/"
+    },
+    {
+      "title": "US EPA food waste data",
+      "url": "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/food-material-specific-data"
+    },
+    {
+      "title": "FoodShiner App Store",
+      "url": "https://apps.apple.com/us/app/foodshiner-pantry-recipes/id1507786821"
+    },
+    {
+      "title": "NoWaste App Store",
+      "url": "https://apps.apple.com/us/app/nowaste-food-inventory-list/id926211004"
+    },
+    {
+      "title": "Voice Dream App Store",
+      "url": "https://apps.apple.com/us/app/voice-dream-natural-reader/id496177674"
+    },
+    {
+      "title": "Hedy learning-differences notes",
+      "url": "https://www.hedy.ai/post/accommodations-learning-differences/"
+    },
+    {
+      "title": "Resident Center App Store",
+      "url": "https://apps.apple.com/us/app/resident-center/id1466854902"
+    },
+    {
+      "title": "door.lease maintenance requests",
+      "url": "https://door.lease/maintenance-request-with-photos"
+    },
+    {
+      "title": "Tripple App Store",
+      "url": "https://apps.apple.com/us/app/tripple-your-digital-legacy/id1600650253"
+    },
+    {
+      "title": "Beneficiary Plan App Store",
+      "url": "https://apps.apple.com/us/app/beneficiary-plan/id6443579751"
+    },
+    {
+      "title": "DGLegacy",
+      "url": "https://www.dglegacy.com/"
+    },
+    {
+      "title": "Cookie Voice Recipes App Store",
+      "url": "https://apps.apple.com/us/app/cookie-voice-recipes/id6755049877"
+    },
+    {
+      "title": "Scran coverage",
+      "url": "https://www.heraldscotland.com/news/26442020.edinburgh-app-makes-cooking-easier-neurodivergent-users/"
+    },
+    {
+      "title": "Be My Eyes App Store",
+      "url": "https://apps.apple.com/us/app/be-my-eyes/id905177575"
+    },
+    {
+      "title": "Pet Care & Medication Tracker App Store",
+      "url": "https://apps.apple.com/us/app/pet-care-medication-tracker/id6760020801"
+    },
+    {
+      "title": "Pet Med Minder",
+      "url": "https://petmedminder.com/"
+    },
+    {
+      "title": "Can It App Store",
+      "url": "https://apps.apple.com/us/app/can-it/id6781058234"
+    },
+    {
+      "title": "Seal App Store",
+      "url": "https://apps.apple.com/us/app/seal-home-canning-safety/id6778012488"
+    },
+    {
+      "title": "Waste Tally App Store",
+      "url": "https://apps.apple.com/us/app/waste-tally-for-restaurants/id6739500752"
+    },
+    {
+      "title": "Winnow",
+      "url": "https://www.winnowsolutions.com/product/food-waste-management-software"
+    },
+    {
+      "title": "Lend Engine",
+      "url": "https://www.lend-engine.com/"
+    },
+    {
+      "title": "ToolTrust",
+      "url": "https://tooltrust.org/"
+    },
+    {
+      "title": "Fabman",
+      "url": "https://fabman.io/"
+    },
+    {
+      "title": "Spoolstock App Store",
+      "url": "https://apps.apple.com/us/app/spoolstock-3d-printing-hub/id6480470069"
+    },
+    {
+      "title": "Filament Genius",
+      "url": "https://filamentgenius.app/"
+    },
+    {
+      "title": "PrintMate",
+      "url": "https://foggyapps.com/printmate/"
+    },
+    {
+      "title": "DarkroomLog App Store",
+      "url": "https://apps.apple.com/us/app/darkroomlog/id6761314118"
+    },
+    {
+      "title": "FilmLogPro",
+      "url": "https://github.com/Panolix/FilmLogPro"
+    },
+    {
+      "title": "ClayLab App Store",
+      "url": "https://apps.apple.com/us/app/claylab/id1455800155"
+    },
+    {
+      "title": "GlazeShare App Store",
+      "url": "https://apps.apple.com/us/app/glazeshare/id6758314070"
+    },
+    {
+      "title": "Roastmaster App Store",
+      "url": "https://apps.apple.com/us/app/roastmaster/id375526217"
+    },
+    {
+      "title": "CrackLog App Store",
+      "url": "https://apps.apple.com/us/app/cracklog-coffee-roast-log/id6794964893"
+    },
+    {
+      "title": "Fermenty App Store",
+      "url": "https://apps.apple.com/us/app/fermenty/id6759230036"
+    },
+    {
+      "title": "Fermento App Store",
+      "url": "https://apps.apple.com/us/app/fermento-fermentation-journal/id6470132496"
+    },
+    {
+      "title": "ApiNote App Store",
+      "url": "https://apps.apple.com/us/app/apinote-beekeeping-hive-log/id6752503587"
+    },
+    {
+      "title": "Beekeeping app comparison",
+      "url": "https://beekeeping-diary.eu/blog/en/best-beekeeping-apps-2026/"
+    }
+  ],
+  "assumptions": [
+    "US App Store and web evidence; scores are heuristic.",
+    "Localization ignored.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Keyword search volume and app-specific demand are not verified.",
+      "Monetization willingness-to-pay is not verified."
+    ],
+    "conflicts": [
+      "Several initially promising niches have direct competitors and were rejected after cross-checking."
+    ],
+    "verified_claims": [
+      "App Store result counts and competitor listings were checked where available."
+    ]
+  },
+  "next_prompt": "Check competition and monetization across AI, cooking, health, home, finance, accessibility, community, and specialist hobby niches."
+}

@@ -1,0 +1,48 @@
+{
+  "round": 7,
+  "stage": "research_round",
+  "research_result": {
+    "id": "offline-sync",
+    "title": "Offline-first AI assistant with sync",
+    "problem": "AI assistants fail without connectivity."
+  },
+  "keyword_evidence": [
+    {
+      "query": "Offline-first AI assistant with sync",
+      "source": "https://github.com/maniotrix/offline-ai-assistant"
+    }
+  ],
+  "competitor_check": "Layla and offline AI agent projects already cover offline operation and sync queues.",
+  "score": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.65
+  },
+  "decision": "reject",
+  "open_questions": [
+    "Can this be differentiated from existing products?"
+  ],
+  "sources": [
+    {
+      "title": "Offline AI assistant project",
+      "url": "https://github.com/maniotrix/offline-ai-assistant"
+    }
+  ],
+  "assumptions": [
+    "US market and web evidence; scores are heuristic.",
+    "APIs are allowed.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Demand and willingness-to-pay are not verified."
+    ],
+    "conflicts": [
+      "Layla and offline AI agent projects already cover offline operation and sync queues."
+    ]
+  },
+  "next_prompt": "Continue to the next research round."
+}

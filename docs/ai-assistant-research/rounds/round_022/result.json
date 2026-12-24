@@ -1,0 +1,48 @@
+{
+  "round": 22,
+  "stage": "research_round",
+  "research_result": {
+    "id": "multi-agent",
+    "title": "Multi-agent collaboration assistant",
+    "problem": "Single models struggle with complex workflows."
+  },
+  "keyword_evidence": [
+    {
+      "query": "Multi-agent collaboration assistant",
+      "source": "https://bloome.im/features/multi-agent"
+    }
+  ],
+  "competitor_check": "Kimi and Bloome already provide multi-agent collaboration in one chat.",
+  "score": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.65
+  },
+  "decision": "reject",
+  "open_questions": [
+    "Can this be differentiated from existing products?"
+  ],
+  "sources": [
+    {
+      "title": "Bloome multi-agent collaboration",
+      "url": "https://bloome.im/features/multi-agent"
+    }
+  ],
+  "assumptions": [
+    "US market and web evidence; scores are heuristic.",
+    "APIs are allowed.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Demand and willingness-to-pay are not verified."
+    ],
+    "conflicts": [
+      "Kimi and Bloome already provide multi-agent collaboration in one chat."
+    ]
+  },
+  "next_prompt": "Continue to the next research round."
+}

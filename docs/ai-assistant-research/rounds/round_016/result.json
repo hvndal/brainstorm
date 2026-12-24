@@ -1,0 +1,49 @@
+{
+  "round": 16,
+  "stage": "research_round",
+  "research_result": {
+    "id": "uncertain",
+    "title": "Uncertain calibrated confidence assistant",
+    "problem": "LLMs are overconfident and hide uncertainty."
+  },
+  "keyword_evidence": [
+    {
+      "query": "Uncertain calibrated confidence assistant",
+      "source": "https://news.mit.edu/2026/teaching-ai-models-to-say-im-not-sure-0422"
+    }
+  ],
+  "competitor_check": "Uncertainty signals and calibration research exist, but a general explainability layer with alternatives and abstention remains differentiated.",
+  "score": {
+    "demand": 8,
+    "competition": 5,
+    "monetization": 7,
+    "differentiation": 8,
+    "strategic_fit": 8,
+    "total": 7.2
+  },
+  "decision": "provisional_keep",
+  "open_questions": [
+    "Is there a differentiated production adoption path?",
+    "Is keyword demand validated?"
+  ],
+  "sources": [
+    {
+      "title": "MIT teaching AI to say I am not sure",
+      "url": "https://news.mit.edu/2026/teaching-ai-models-to-say-im-not-sure-0422"
+    }
+  ],
+  "assumptions": [
+    "US market and web evidence; scores are heuristic.",
+    "APIs are allowed.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Demand and willingness-to-pay are not verified."
+    ],
+    "conflicts": [
+      "Uncertainty signals and calibration research exist, but a general explainability layer with alternatives and abstention remains differentiated."
+    ]
+  },
+  "next_prompt": "Continue to the next research round."
+}

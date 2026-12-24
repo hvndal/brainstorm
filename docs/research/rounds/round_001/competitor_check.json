@@ -1,0 +1,188 @@
+[
+  {
+    "niche_id": "visual-comfort-venue-guide",
+    "competitors": [
+      {
+        "name": "SpectrumScan",
+        "note": "Crowdsourced real-time light and sound data"
+      },
+      {
+        "name": "HushMap",
+        "note": "Noise, crowd density, and lighting reports"
+      },
+      {
+        "name": "KultureCity",
+        "note": "Sensory-inclusive certified venues"
+      },
+      {
+        "name": "Atly",
+        "note": "General need-based venue search including quiet cafes"
+      }
+    ]
+  },
+  {
+    "niche_id": "offline-community-pantry",
+    "competitors": [
+      {
+        "name": "FridgeFinder",
+        "note": "Native community-fridge map, inventory, and volunteer coordination; only 2 ratings"
+      },
+      {
+        "name": "Food Pantry Helper",
+        "note": "Cloud-based pantry management"
+      },
+      {
+        "name": "PantrySoft",
+        "note": "Cloud pantry management"
+      },
+      {
+        "name": "PantryLink",
+        "note": "Android offline logging"
+      }
+    ]
+  },
+  {
+    "niche_id": "low-vision-voice-pantry",
+    "competitors": [
+      {
+        "name": "Grocery Pal",
+        "note": "VoiceOver-friendly grocery lists"
+      },
+      {
+        "name": "Well Stockd",
+        "note": "Voice-filled pantry inventory"
+      },
+      {
+        "name": "FoodShiner",
+        "note": "Bluetooth hands-free barcode scanning"
+      },
+      {
+        "name": "Pantryly",
+        "note": "Hands-free cooking"
+      }
+    ]
+  },
+  {
+    "niche_id": "medication-caregiver",
+    "competitors": [
+      {
+        "name": "Hero",
+        "rating": "4.7/5 from 11,067 ratings"
+      },
+      {
+        "name": "Medisafe",
+        "rating": "4.71/5 from 101,734 ratings"
+      }
+    ]
+  },
+  {
+    "niche_id": "subscription-tracker",
+    "competitors": [
+      {
+        "name": "Rocket Money",
+        "rating": "4.47/5 from 418,083 ratings"
+      },
+      {
+        "name": "Bobby",
+        "rating": "4.75/5 from 8,061 ratings"
+      },
+      {
+        "name": "Billshark",
+        "note": "Bill negotiation service"
+      },
+      {
+        "name": "Pricecut",
+        "note": "Bill negotiation service"
+      }
+    ]
+  },
+  {
+    "niche_id": "pantry-food-waste",
+    "competitors": [
+      {
+        "name": "FoodShiner",
+        "rating": "4.59/5 from 157 ratings"
+      },
+      {
+        "name": "NoWaste",
+        "rating": "4.18/5 from 764 ratings"
+      },
+      {
+        "name": "My Pantry Tracker",
+        "note": "Barcode inventory"
+      }
+    ]
+  },
+  {
+    "niche_id": "dyslexia-voice-journal",
+    "competitors": [
+      {
+        "name": "Voice Dream",
+        "rating": "4.49/5 from 14,631 ratings"
+      },
+      {
+        "name": "NaturalReader",
+        "rating": "4.55/5 from 9,385 ratings"
+      },
+      {
+        "name": "Audio Diary",
+        "rating": "4.85/5 from 334 ratings"
+      },
+      {
+        "name": "Hedy",
+        "note": "AI note-taking for learning differences"
+      }
+    ]
+  },
+  {
+    "niche_id": "tenant-maintenance-log",
+    "competitors": [
+      {
+        "name": "Resident Center",
+        "rating": "4.78/5 from 162,535 ratings"
+      },
+      {
+        "name": "TurboTenant Resident",
+        "rating": "4.61/5 from 6,958 ratings"
+      },
+      {
+        "name": "door.lease",
+        "note": "Maintenance photos and timelines"
+      }
+    ]
+  },
+  {
+    "niche_id": "digital-legacy-planner",
+    "competitors": [
+      {
+        "name": "Tripple",
+        "rating": "4.78/5 from 18 ratings"
+      },
+      {
+        "name": "Beneficiary Plan",
+        "note": "Assets and beneficiaries"
+      },
+      {
+        "name": "DGLegacy",
+        "note": "Digital legacy planning"
+      }
+    ]
+  },
+  {
+    "niche_id": "accessible-cooking",
+    "competitors": [
+      {
+        "name": "Cookie Voice Recipes",
+        "note": "Voice-controlled accessible recipes"
+      },
+      {
+        "name": "Scran",
+        "note": "Neurodivergent-friendly recipe simplification"
+      },
+      {
+        "name": "Be My Eyes",
+        "rating": "4.78/5 from 11,415 ratings"
+      }
+    ]
+  }
+]

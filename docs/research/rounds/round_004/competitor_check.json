@@ -1,0 +1,342 @@
+[
+  {
+    "niche_id": "visual-comfort-venue-guide",
+    "competitors": [
+      {
+        "name": "SpectrumScan",
+        "note": "Crowdsourced real-time light and sound data"
+      },
+      {
+        "name": "HushMap",
+        "note": "Noise, crowd density, and lighting reports"
+      },
+      {
+        "name": "KultureCity",
+        "note": "Sensory-inclusive certified venues"
+      },
+      {
+        "name": "Atly",
+        "note": "General need-based venue search including quiet cafes"
+      }
+    ]
+  },
+  {
+    "niche_id": "offline-community-pantry",
+    "competitors": [
+      {
+        "name": "FridgeFinder",
+        "note": "Native community-fridge map, inventory, and volunteer coordination; only 2 ratings"
+      },
+      {
+        "name": "Food Pantry Helper",
+        "note": "Cloud-based pantry management"
+      },
+      {
+        "name": "PantrySoft",
+        "note": "Cloud pantry management"
+      },
+      {
+        "name": "PantryLink",
+        "note": "Android offline logging"
+      }
+    ]
+  },
+  {
+    "niche_id": "low-vision-voice-pantry",
+    "competitors": [
+      {
+        "name": "Grocery Pal",
+        "note": "VoiceOver-friendly grocery lists"
+      },
+      {
+        "name": "Well Stockd",
+        "note": "Voice-filled pantry inventory"
+      },
+      {
+        "name": "FoodShiner",
+        "note": "Bluetooth hands-free barcode scanning"
+      },
+      {
+        "name": "Pantryly",
+        "note": "Hands-free cooking"
+      }
+    ]
+  },
+  {
+    "niche_id": "medication-caregiver",
+    "competitors": [
+      {
+        "name": "Hero",
+        "rating": "4.7/5 from 11,067 ratings"
+      },
+      {
+        "name": "Medisafe",
+        "rating": "4.71/5 from 101,734 ratings"
+      }
+    ]
+  },
+  {
+    "niche_id": "subscription-tracker",
+    "competitors": [
+      {
+        "name": "Rocket Money",
+        "rating": "4.47/5 from 418,083 ratings"
+      },
+      {
+        "name": "Bobby",
+        "rating": "4.75/5 from 8,061 ratings"
+      },
+      {
+        "name": "Billshark",
+        "note": "Bill negotiation service"
+      },
+      {
+        "name": "Pricecut",
+        "note": "Bill negotiation service"
+      }
+    ]
+  },
+  {
+    "niche_id": "pantry-food-waste",
+    "competitors": [
+      {
+        "name": "FoodShiner",
+        "rating": "4.59/5 from 157 ratings"
+      },
+      {
+        "name": "NoWaste",
+        "rating": "4.18/5 from 764 ratings"
+      },
+      {
+        "name": "My Pantry Tracker",
+        "note": "Barcode inventory"
+      }
+    ]
+  },
+  {
+    "niche_id": "dyslexia-voice-journal",
+    "competitors": [
+      {
+        "name": "Voice Dream",
+        "rating": "4.49/5 from 14,631 ratings"
+      },
+      {
+        "name": "NaturalReader",
+        "rating": "4.55/5 from 9,385 ratings"
+      },
+      {
+        "name": "Audio Diary",
+        "rating": "4.85/5 from 334 ratings"
+      },
+      {
+        "name": "Hedy",
+        "note": "AI note-taking for learning differences"
+      }
+    ]
+  },
+  {
+    "niche_id": "tenant-maintenance-log",
+    "competitors": [
+      {
+        "name": "Resident Center",
+        "rating": "4.78/5 from 162,535 ratings"
+      },
+      {
+        "name": "TurboTenant Resident",
+        "rating": "4.61/5 from 6,958 ratings"
+      },
+      {
+        "name": "door.lease",
+        "note": "Maintenance photos and timelines"
+      }
+    ]
+  },
+  {
+    "niche_id": "digital-legacy-planner",
+    "competitors": [
+      {
+        "name": "Tripple",
+        "rating": "4.78/5 from 18 ratings"
+      },
+      {
+        "name": "Beneficiary Plan",
+        "note": "Assets and beneficiaries"
+      },
+      {
+        "name": "DGLegacy",
+        "note": "Digital legacy planning"
+      }
+    ]
+  },
+  {
+    "niche_id": "accessible-cooking",
+    "competitors": [
+      {
+        "name": "Cookie Voice Recipes",
+        "note": "Voice-controlled accessible recipes"
+      },
+      {
+        "name": "Scran",
+        "note": "Neurodivergent-friendly recipe simplification"
+      },
+      {
+        "name": "Be My Eyes",
+        "rating": "4.78/5 from 11,415 ratings"
+      }
+    ]
+  },
+  {
+    "niche_id": "pet-medication",
+    "competitors": [
+      {
+        "name": "Pet Care & Medication Tracker",
+        "rating": "4.91/5 from 11 ratings"
+      },
+      {
+        "name": "Pet Med Minder",
+        "note": "Weight-based dosage calculator"
+      },
+      {
+        "name": "Pet Pill Reminder",
+        "note": "Dose history and vet reports"
+      }
+    ]
+  },
+  {
+    "niche_id": "home-canning",
+    "competitors": [
+      {
+        "name": "Can It",
+        "note": "Inventory, recipes, and batch tracking"
+      },
+      {
+        "name": "Jarred",
+        "note": "Canning journal and pantry"
+      },
+      {
+        "name": "Seal",
+        "note": "USDA-cited safety and processing times"
+      }
+    ]
+  },
+  {
+    "niche_id": "restaurant-food-waste",
+    "competitors": [
+      {
+        "name": "Waste Tally",
+        "note": "Restaurant waste logging and cost impact"
+      },
+      {
+        "name": "TablTrak",
+        "note": "Food cost and margin management"
+      },
+      {
+        "name": "Winnow",
+        "note": "AI waste tracking"
+      }
+    ]
+  },
+  {
+    "niche_id": "tool-library",
+    "competitors": [
+      {
+        "name": "Lend Engine",
+        "note": "Tool-library inventory and loans"
+      },
+      {
+        "name": "ToolTrust",
+        "note": "Barcode checkout and memberships"
+      },
+      {
+        "name": "Fabman",
+        "note": "Makerspace booking and access"
+      }
+    ]
+  },
+  {
+    "niche_id": "3d-printing-filament",
+    "competitors": [
+      {
+        "name": "Spoolstock",
+        "rating": "4.56/5 from 131 ratings"
+      },
+      {
+        "name": "Filament Genius",
+        "note": "Spool usage and project costs"
+      },
+      {
+        "name": "PrintMate",
+        "note": "Cost calculator and sales manager"
+      }
+    ]
+  },
+  {
+    "niche_id": "film-development-log",
+    "competitors": [
+      {
+        "name": "DarkroomLog",
+        "note": "Film roll and printing-session logger"
+      },
+      {
+        "name": "FilmLogPro",
+        "note": "Local-first darkroom logbook"
+      },
+      {
+        "name": "The Darkroom app",
+        "note": "Film workflow companion"
+      }
+    ]
+  },
+  {
+    "niche_id": "pottery-kiln-log",
+    "competitors": [
+      {
+        "name": "ClayLab",
+        "rating": "4.63/5 from 374 ratings"
+      },
+      {
+        "name": "GlazeShare",
+        "rating": "4.66/5 from 32 ratings"
+      }
+    ]
+  },
+  {
+    "niche_id": "coffee-roast-log",
+    "competitors": [
+      {
+        "name": "Roastmaster",
+        "note": "Long-term roast history"
+      },
+      {
+        "name": "CrackLog",
+        "note": "Roast curves and batch cards"
+      }
+    ]
+  },
+  {
+    "niche_id": "fermentation-tracker",
+    "competitors": [
+      {
+        "name": "Fermenty",
+        "note": "Fermentation batches and reminders"
+      },
+      {
+        "name": "Fermento",
+        "note": "Journals, cultures, and HACCP logs"
+      }
+    ]
+  },
+  {
+    "niche_id": "beekeeping-hive-log",
+    "competitors": [
+      {
+        "name": "ApiNote",
+        "rating": "4.4/5 from 8 ratings"
+      },
+      {
+        "name": "Beekeeping Diary",
+        "note": "AI hive-condition analysis"
+      }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "visual-comfort-venue-guide": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 5,
+    "strategic_fit": 7,
+    "total": 6.0
+  },
+  "offline-community-pantry": {
+    "demand": 8,
+    "competition": 6,
+    "monetization": 7,
+    "differentiation": 7,
+    "strategic_fit": 8,
+    "total": 7.2
+  },
+  "low-vision-voice-pantry": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 6,
+    "strategic_fit": 7,
+    "total": 6.2
+  }
+}

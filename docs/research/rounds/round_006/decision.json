@@ -1,0 +1,42 @@
+{
+  "pet-medication": {
+    "decision": "reject",
+    "reason": "Dedicated pet medication apps already cover multiple pets, schedules, dose history, refills, and weight-based dosing."
+  },
+  "home-canning": {
+    "decision": "reject",
+    "reason": "Can It, Jarred, and Seal already cover batch logs, inventory, and USDA-cited canning safety."
+  },
+  "restaurant-food-waste": {
+    "decision": "reject",
+    "reason": "Waste Tally, TablTrak, and Winnow already provide restaurant waste tracking and cost insights."
+  },
+  "tool-library": {
+    "decision": "reject",
+    "reason": "Lend Engine, ToolTrust, vFound, Spacebring, Fabman, and Zipper already cover tool loans, equipment booking, certifications, and memberships."
+  },
+  "3d-printing-filament": {
+    "decision": "reject",
+    "reason": "Spoolstock, Filament Genius, Filament Flow, and PrintMate already cover spool inventory, usage, and project costs."
+  },
+  "film-development-log": {
+    "decision": "reject",
+    "reason": "DarkroomLog, FilmLogPro, The Darkroom app, and other film tools already cover rolls, development sessions, chemistry, and printing records."
+  },
+  "pottery-kiln-log": {
+    "decision": "reject",
+    "reason": "ClayLab and GlazeShare already track pottery pieces, glazes, firings, and studio inventory."
+  },
+  "coffee-roast-log": {
+    "decision": "reject",
+    "reason": "Roastmaster and CrackLog already cover roast history, temperature curves, and batch records."
+  },
+  "fermentation-tracker": {
+    "decision": "reject",
+    "reason": "Fermenty and Fermento already cover batches, timelines, pH, salt percentages, reminders, and exports."
+  },
+  "beekeeping-hive-log": {
+    "decision": "reject",
+    "reason": "ApiNote and Beekeeping Diary already cover inspections, queens, treatments, harvests, and AI-assisted records."
+  }
+}

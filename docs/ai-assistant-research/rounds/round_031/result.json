@@ -1,0 +1,48 @@
+{
+  "round": 31,
+  "stage": "research_round",
+  "research_result": {
+    "id": "data-portability",
+    "title": "Unified AI data portability assistant",
+    "problem": "AI data and memories are locked into providers."
+  },
+  "keyword_evidence": [
+    {
+      "query": "Unified AI data portability assistant",
+      "source": "https://medium.com/@adi_leviim/can-you-take-your-ai-memory-with-you-52e882e94321"
+    }
+  ],
+  "competitor_check": "Export guides and Mem0 already cover memory export and portability.",
+  "score": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.65
+  },
+  "decision": "reject",
+  "open_questions": [
+    "Can this be differentiated from existing products?"
+  ],
+  "sources": [
+    {
+      "title": "Move your AI memory guide",
+      "url": "https://medium.com/@adi_leviim/can-you-take-your-ai-memory-with-you-52e882e94321"
+    }
+  ],
+  "assumptions": [
+    "US market and web evidence; scores are heuristic.",
+    "APIs are allowed.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Demand and willingness-to-pay are not verified."
+    ],
+    "conflicts": [
+      "Export guides and Mem0 already cover memory export and portability."
+    ]
+  },
+  "next_prompt": "Continue to the next research round."
+}

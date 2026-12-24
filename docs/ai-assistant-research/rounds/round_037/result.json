@@ -1,0 +1,49 @@
+{
+  "round": 37,
+  "stage": "research_round",
+  "research_result": {
+    "id": "memory-port",
+    "title": "MemoryPort unified AI memory portability",
+    "problem": "AI memories are locked into individual providers."
+  },
+  "keyword_evidence": [
+    {
+      "query": "MemoryPort unified AI memory portability",
+      "source": "https://mypenny.ai/blog/can-you-export-your-ai-memory"
+    }
+  ],
+  "competitor_check": "Export guides and Mem0 exist, but a unified cross-provider memory graph with edit, delete, export, and import controls remains differentiated.",
+  "score": {
+    "demand": 8,
+    "competition": 5,
+    "monetization": 7,
+    "differentiation": 8,
+    "strategic_fit": 7,
+    "total": 7.05
+  },
+  "decision": "provisional_keep",
+  "open_questions": [
+    "Is there a differentiated production adoption path?",
+    "Is keyword demand validated?"
+  ],
+  "sources": [
+    {
+      "title": "Can you export your AI memory",
+      "url": "https://mypenny.ai/blog/can-you-export-your-ai-memory"
+    }
+  ],
+  "assumptions": [
+    "US market and web evidence; scores are heuristic.",
+    "APIs are allowed.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Demand and willingness-to-pay are not verified."
+    ],
+    "conflicts": [
+      "Export guides and Mem0 exist, but a unified cross-provider memory graph with edit, delete, export, and import controls remains differentiated."
+    ]
+  },
+  "next_prompt": "Define the strongest candidates to full blueprints with APIs, safety, and evaluation."
+}

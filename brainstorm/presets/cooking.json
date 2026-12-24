@@ -1,0 +1,33 @@
+{
+  "id": "cooking",
+  "name": "Cooking and food",
+  "description": "iOS opportunities for cooking, meal planning, ingredients, and food-related routines.",
+  "markets": [
+    "home cooks with limited time",
+    "busy families planning meals",
+    "people cooking with specific ingredients"
+  ],
+  "audiences": [
+    "busy home cooks",
+    "families",
+    "ingredient-focused cooks"
+  ],
+  "seed_keywords": [
+    "meal planner app",
+    "recipe organizer",
+    "ingredient scanner",
+    "dinner ideas app"
+  ],
+  "monetization_models": [
+    "free with premium features",
+    "subscription",
+    "one-time purchase",
+    "affiliate revenue"
+  ],
+  "constraints": [
+    "Favor cooking workflows that reduce planning time or food waste.",
+    "Do not assume ingredient recognition or recipe quality without evidence.",
+    "Ignore localization and internationalization."
+  ],
+  "instructions": "Explore specific cooking niches rather than another general recipe app."
+}

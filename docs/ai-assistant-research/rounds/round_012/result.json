@@ -1,0 +1,49 @@
+{
+  "round": 12,
+  "stage": "research_round",
+  "research_result": {
+    "id": "swift-lens",
+    "title": "SwiftLens SwiftUI accessibility review",
+    "problem": "SwiftUI is not accessible by default and developers miss issues."
+  },
+  "keyword_evidence": [
+    {
+      "query": "SwiftLens SwiftUI accessibility review",
+      "source": "https://www.deque.com/blog/swiftui-accessibility-goodies-gotchas-part-1/"
+    }
+  ],
+  "competitor_check": "Agent skills and guides exist, but no polished dedicated SwiftUI accessibility review app was found.",
+  "score": {
+    "demand": 8,
+    "competition": 4,
+    "monetization": 7,
+    "differentiation": 9,
+    "strategic_fit": 8,
+    "total": 7.2
+  },
+  "decision": "provisional_keep",
+  "open_questions": [
+    "Is there a differentiated production adoption path?",
+    "Is keyword demand validated?"
+  ],
+  "sources": [
+    {
+      "title": "Deque SwiftUI accessibility guidance",
+      "url": "https://www.deque.com/blog/swiftui-accessibility-goodies-gotchas-part-1/"
+    }
+  ],
+  "assumptions": [
+    "US market and web evidence; scores are heuristic.",
+    "APIs are allowed.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Demand and willingness-to-pay are not verified."
+    ],
+    "conflicts": [
+      "Agent skills and guides exist, but no polished dedicated SwiftUI accessibility review app was found."
+    ]
+  },
+  "next_prompt": "Continue to the next research round."
+}

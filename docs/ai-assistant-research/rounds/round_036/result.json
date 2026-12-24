@@ -1,0 +1,48 @@
+{
+  "round": 36,
+  "stage": "research_round",
+  "research_result": {
+    "id": "low-vision",
+    "title": "Low-vision image description assistant",
+    "problem": "Visual information is inaccessible to blind and low-vision users."
+  },
+  "keyword_evidence": [
+    {
+      "query": "Low-vision image description assistant",
+      "source": "https://www.seeingai.com/"
+    }
+  ],
+  "competitor_check": "Visaria, Envision, and Seeing AI already provide image description and text-to-speech.",
+  "score": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.65
+  },
+  "decision": "reject",
+  "open_questions": [
+    "Can this be differentiated from existing products?"
+  ],
+  "sources": [
+    {
+      "title": "Seeing AI visual assistant",
+      "url": "https://www.seeingai.com/"
+    }
+  ],
+  "assumptions": [
+    "US market and web evidence; scores are heuristic.",
+    "APIs are allowed.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Demand and willingness-to-pay are not verified."
+    ],
+    "conflicts": [
+      "Visaria, Envision, and Seeing AI already provide image description and text-to-speech."
+    ]
+  },
+  "next_prompt": "Continue to the next research round."
+}

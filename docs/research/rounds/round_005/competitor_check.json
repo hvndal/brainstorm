@@ -1,0 +1,65 @@
+[
+  {
+    "niche_id": "visual-comfort-venue-guide",
+    "competitors": [
+      {
+        "name": "SpectrumScan",
+        "note": "Crowdsourced real-time light and sound data"
+      },
+      {
+        "name": "HushMap",
+        "note": "Noise, crowd density, and lighting reports"
+      },
+      {
+        "name": "KultureCity",
+        "note": "Sensory-inclusive certified venues"
+      },
+      {
+        "name": "Atly",
+        "note": "General need-based venue search including quiet cafes"
+      }
+    ]
+  },
+  {
+    "niche_id": "offline-community-pantry",
+    "competitors": [
+      {
+        "name": "FridgeFinder",
+        "note": "Native community-fridge map, inventory, and volunteer coordination; only 2 ratings"
+      },
+      {
+        "name": "Food Pantry Helper",
+        "note": "Cloud-based pantry management"
+      },
+      {
+        "name": "PantrySoft",
+        "note": "Cloud pantry management"
+      },
+      {
+        "name": "PantryLink",
+        "note": "Android offline logging"
+      }
+    ]
+  },
+  {
+    "niche_id": "low-vision-voice-pantry",
+    "competitors": [
+      {
+        "name": "Grocery Pal",
+        "note": "VoiceOver-friendly grocery lists"
+      },
+      {
+        "name": "Well Stockd",
+        "note": "Voice-filled pantry inventory"
+      },
+      {
+        "name": "FoodShiner",
+        "note": "Bluetooth hands-free barcode scanning"
+      },
+      {
+        "name": "Pantryly",
+        "note": "Hands-free cooking"
+      }
+    ]
+  }
+]

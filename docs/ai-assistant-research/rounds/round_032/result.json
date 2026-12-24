@@ -1,0 +1,48 @@
+{
+  "round": 32,
+  "stage": "research_round",
+  "research_result": {
+    "id": "offline-model-choice",
+    "title": "On-device model selection assistant",
+    "problem": "Users cannot choose models that fit their device."
+  },
+  "keyword_evidence": [
+    {
+      "query": "On-device model selection assistant",
+      "source": "https://ondevice-ai.app/"
+    }
+  ],
+  "competitor_check": "On Device AI and Extentos already provide device-fit model selection.",
+  "score": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.65
+  },
+  "decision": "reject",
+  "open_questions": [
+    "Can this be differentiated from existing products?"
+  ],
+  "sources": [
+    {
+      "title": "On Device AI",
+      "url": "https://ondevice-ai.app/"
+    }
+  ],
+  "assumptions": [
+    "US market and web evidence; scores are heuristic.",
+    "APIs are allowed.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Demand and willingness-to-pay are not verified."
+    ],
+    "conflicts": [
+      "On Device AI and Extentos already provide device-fit model selection."
+    ]
+  },
+  "next_prompt": "Continue to the next research round."
+}

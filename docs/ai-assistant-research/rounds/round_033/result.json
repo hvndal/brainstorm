@@ -1,0 +1,48 @@
+{
+  "round": 33,
+  "stage": "research_round",
+  "research_result": {
+    "id": "real-world-actions",
+    "title": "Real-world action assistant with API approvals",
+    "problem": "LLMs cannot safely act in the real world."
+  },
+  "keyword_evidence": [
+    {
+      "query": "Real-world action assistant with API approvals",
+      "source": "https://agentdraft.io/"
+    }
+  ],
+  "competitor_check": "AgentDraft and existing email/calendar assistants already provide approved actions.",
+  "score": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.65
+  },
+  "decision": "reject",
+  "open_questions": [
+    "Can this be differentiated from existing products?"
+  ],
+  "sources": [
+    {
+      "title": "AgentDraft approvals",
+      "url": "https://agentdraft.io/"
+    }
+  ],
+  "assumptions": [
+    "US market and web evidence; scores are heuristic.",
+    "APIs are allowed.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Demand and willingness-to-pay are not verified."
+    ],
+    "conflicts": [
+      "AgentDraft and existing email/calendar assistants already provide approved actions."
+    ]
+  },
+  "next_prompt": "Continue to the next research round."
+}

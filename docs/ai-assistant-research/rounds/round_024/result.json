@@ -1,0 +1,48 @@
+{
+  "round": 24,
+  "stage": "research_round",
+  "research_result": {
+    "id": "explainability",
+    "title": "AI decision explainability assistant",
+    "problem": "Black-box decisions need explanations."
+  },
+  "keyword_evidence": [
+    {
+      "query": "AI decision explainability assistant",
+      "source": "https://www.decisionrules.io/en/articles/explainable-ai-when-a-decision-needs-more-than-an-answer/"
+    }
+  ],
+  "competitor_check": "DecisionRules and MIT Lincoln Laboratory already cover explainable AI decision support.",
+  "score": {
+    "demand": 7,
+    "competition": 5,
+    "monetization": 6,
+    "differentiation": 4,
+    "strategic_fit": 6,
+    "total": 5.65
+  },
+  "decision": "reject",
+  "open_questions": [
+    "Can this be differentiated from existing products?"
+  ],
+  "sources": [
+    {
+      "title": "DecisionRules explainable AI",
+      "url": "https://www.decisionrules.io/en/articles/explainable-ai-when-a-decision-needs-more-than-an-answer/"
+    }
+  ],
+  "assumptions": [
+    "US market and web evidence; scores are heuristic.",
+    "APIs are allowed.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Demand and willingness-to-pay are not verified."
+    ],
+    "conflicts": [
+      "DecisionRules and MIT Lincoln Laboratory already cover explainable AI decision support."
+    ]
+  },
+  "next_prompt": "Continue to the next research round."
+}

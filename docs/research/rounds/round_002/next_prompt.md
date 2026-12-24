@@ -1,0 +1,1 @@
+Check competition and monetization across AI, cooking, health, home, finance, accessibility, community, and specialist hobby niches.

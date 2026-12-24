@@ -1,0 +1,49 @@
+{
+  "round": 5,
+  "stage": "research_round",
+  "research_result": {
+    "id": "plan-check",
+    "title": "PlanCheck multi-step plan validator",
+    "problem": "AI agents lose constraints, dependencies, and ordering during execution."
+  },
+  "keyword_evidence": [
+    {
+      "query": "PlanCheck multi-step plan validator",
+      "source": "https://arxiv.org/html/2604.13092"
+    }
+  ],
+  "competitor_check": "Planner/executor/validator GitHub agents exist, but a polished deterministic plan compiler with approval gates remains differentiated.",
+  "score": {
+    "demand": 8,
+    "competition": 5,
+    "monetization": 8,
+    "differentiation": 8,
+    "strategic_fit": 9,
+    "total": 7.55
+  },
+  "decision": "provisional_keep",
+  "open_questions": [
+    "Is there a differentiated production adoption path?",
+    "Is keyword demand validated?"
+  ],
+  "sources": [
+    {
+      "title": "PlanCompiler deterministic architecture",
+      "url": "https://arxiv.org/html/2604.13092"
+    }
+  ],
+  "assumptions": [
+    "US market and web evidence; scores are heuristic.",
+    "APIs are allowed.",
+    "No app implementation."
+  ],
+  "cross_check": {
+    "unsupported_claims": [
+      "Demand and willingness-to-pay are not verified."
+    ],
+    "conflicts": [
+      "Planner/executor/validator GitHub agents exist, but a polished deterministic plan compiler with approval gates remains differentiated."
+    ]
+  },
+  "next_prompt": "Continue to the next research round."
+}
